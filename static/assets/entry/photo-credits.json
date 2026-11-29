@@ -1,0 +1,57 @@
+[
+  {
+    "file": "place-1.jpg",
+    "place": "Château de Montbéliard",
+    "title": "File:2011-09-16 12-52-14-chateau-montbeliard.jpg",
+    "author": "Thomas Bresson",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:2011-09-16_12-52-14-chateau-montbeliard.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/2011-09-16_12-52-14-chateau-montbeliard.jpg/960px-2011-09-16_12-52-14-chateau-montbeliard.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "sha256": "ec772de665e1dc6237fdae10d0eb523ebd2b0708de1cf19bbbaf7de99fc29c42"
+  },
+  {
+    "file": "place-2.jpg",
+    "place": "Temple Saint-Martin, Montbéliard",
+    "title": "File:Temple Saint-Martin 0007.jpg",
+    "author": "Arnaud 25",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Temple_Saint-Martin_0007.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Temple_Saint-Martin_0007.jpg/960px-Temple_Saint-Martin_0007.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "sha256": "7e29326c92fb1210b24aa441de747fdc4fca27c75c5c41a989e75366c6c393ee"
+  },
+  {
+    "file": "place-3.jpg",
+    "place": "Lion of Belfort",
+    "title": "File:The Lion of Belfort, by Bartholdi.jpg",
+    "author": "",
+    "license": "Public domain",
+    "license_url": null,
+    "source": "https://commons.wikimedia.org/wiki/File:The_Lion_of_Belfort,_by_Bartholdi.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/The_Lion_of_Belfort%2C_by_Bartholdi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sha256": "3f213127d0a580f405adc205dcb542468f33920f17595ae3e5fbe34d9c9ee7e5"
+  },
+  {
+    "file": "place-4.jpg",
+    "place": "Hôtel du Lion Rouge, Montbéliard",
+    "title": "File:Montbéliard Hotel lion rouge.JPG",
+    "author": "Sacamol",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Montb%C3%A9liard_Hotel_lion_rouge.JPG",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Montb%C3%A9liard_Hotel_lion_rouge.JPG/960px-Montb%C3%A9liard_Hotel_lion_rouge.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "sha256": "bbb752118523ac4afe7cc40d1f98fb1a02f6b702eb0cdad35ae79dcaf363f302"
+  },
+  {
+    "file": "place-5.jpg",
+    "place": "Belfort citadel",
+    "title": "File:2011-09-06 14-18-32-citadelle-belfort.jpg",
+    "author": "Thomas Bresson",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:2011-09-06_14-18-32-citadelle-belfort.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/2011-09-06_14-18-32-citadelle-belfort.jpg/960px-2011-09-06_14-18-32-citadelle-belfort.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "sha256": "75eb66069ddcd9c9e1e85f129a5d790f25d7d434a825546f54f566cd3ee92c87"
+  }
+]

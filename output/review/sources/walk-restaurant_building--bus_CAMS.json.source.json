@@ -1,0 +1,5 @@
+{
+  "url": "https://valhalla1.openstreetmap.de/route?json=%7B%22locations%22%3A%20%5B%7B%22lat%22%3A%2047.496186%2C%20%22lon%22%3A%206.803799529411765%7D%2C%20%7B%22lat%22%3A%2047.495767%2C%20%22lon%22%3A%206.803876%7D%5D%2C%20%22costing%22%3A%20%22pedestrian%22%2C%20%22costing_options%22%3A%20%7B%22pedestrian%22%3A%20%7B%22walking_speed%22%3A%204.68%7D%7D%2C%20%22units%22%3A%20%22kilometers%22%2C%20%22language%22%3A%20%22en-US%22%7D",
+  "collected": "2026-11-28T18:16:07.554399+00:00",
+  "sha256": "732a5d86b2c7701c85b66b5feeacc1e33debf2fc40b19ee99c179dc56384876e"
+}

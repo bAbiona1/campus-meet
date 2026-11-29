@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Campus Meet — Montbéliard &amp; Belfort</title>
+<link rel="stylesheet" href="/vendor/leaflet.css">
+<link rel="stylesheet" href="/style.css">
+<script defer src="/vendor/leaflet.js"></script>
+<script defer src="/app.js"></script>
+</head>
+<body data-view="plan" data-entry="landing">
+<div id="entry-shell" class="entry-shell">
+<main class="entry-landing" id="entry-landing"><div class="entry-hero"><div class="entry-brand">campus<span>meet</span></div><div class="entry-hero-copy"><p class="entry-where">Montbéliard &amp; Belfort</p><h1>Different starting points.<br>One place to meet.</h1><p class="entry-lead">Find where everyone can meet, based on their starting places and availability.</p><button id="continue-guest" type="button" class="entry-cta" disabled>Continue as guest</button><p class="entry-support">No account needed.</p><p id="entry-status" role="status"></p></div><details class="entry-credits"><summary>Photo credits</summary><ul><li><a href="https://commons.wikimedia.org/wiki/File:2011-09-16_12-52-14-chateau-montbeliard.jpg" target="_blank" rel="noopener">Château de Montbéliard</a> — Thomas Bresson, <a href="https://creativecommons.org/licenses/by/3.0" target="_blank" rel="noopener">CC BY 3.0</a>. Cropped for display.</li><li><a href="https://commons.wikimedia.org/wiki/File:Temple_Saint-Martin_0007.jpg" target="_blank" rel="noopener">Temple Saint-Martin, Montbéliard</a> — Arnaud 25, <a href="https://creativecommons.org/licenses/by-sa/3.0" target="_blank" rel="noopener">CC BY-SA 3.0</a>. Cropped for display.</li><li><a href="https://commons.wikimedia.org/wiki/File:The_Lion_of_Belfort,_by_Bartholdi.jpg" target="_blank" rel="noopener">Lion of Belfort</a> — Author not specified on Commons, <a href="https://commons.wikimedia.org/wiki/File:The_Lion_of_Belfort,_by_Bartholdi.jpg" target="_blank" rel="noopener">Public domain</a>. Cropped for display.</li><li><a href="https://commons.wikimedia.org/wiki/File:Montb%C3%A9liard_Hotel_lion_rouge.JPG" target="_blank" rel="noopener">Hôtel du Lion Rouge, Montbéliard</a> — Sacamol, <a href="https://creativecommons.org/licenses/by-sa/3.0" target="_blank" rel="noopener">CC BY-SA 3.0</a>. Cropped for display.</li><li><a href="https://commons.wikimedia.org/wiki/File:2011-09-06_14-18-32-citadelle-belfort.jpg" target="_blank" rel="noopener">Belfort citadel</a> — Thomas Bresson, <a href="https://creativecommons.org/licenses/by/3.0" target="_blank" rel="noopener">CC BY 3.0</a>. Cropped for display.</li></ul></details></div><div class="entry-photos"><div class="entry-photo-track"><div class="entry-photo-sequence"><figure class="entry-photo"><img src="/assets/entry/place-1.jpg" alt="Château de Montbéliard" width="960" height="640"><figcaption>Château de Montbéliard</figcaption></figure><figure class="entry-photo"><img src="/assets/entry/place-2.jpg" alt="Temple Saint-Martin, Montbéliard" width="960" height="640"><figcaption>Temple Saint-Martin, Montbéliard</figcaption></figure><figure class="entry-photo"><img src="/assets/entry/place-3.jpg" alt="Lion of Belfort" width="960" height="640"><figcaption>Lion of Belfort</figcaption></figure><figure class="entry-photo"><img src="/assets/entry/place-4.jpg" alt="Hôtel du Lion Rouge, Montbéliard" width="960" height="640"><figcaption>Hôtel du Lion Rouge, Montbéliard</figcaption></figure><figure class="entry-photo"><img src="/assets/entry/place-5.jpg" alt="Belfort citadel" width="960" height="640"><figcaption>Belfort citadel</figcaption></figure></div><div class="entry-photo-sequence" aria-hidden="true" inert><figure class="entry-photo"><img src="/assets/entry/place-1.jpg" alt="Château de Montbéliard" width="960" height="640"><figcaption>Château de Montbéliard</figcaption></figure><figure class="entry-photo"><img src="/assets/entry/place-2.jpg" alt="Temple Saint-Martin, Montbéliard" width="960" height="640"><figcaption>Temple Saint-Martin, Montbéliard</figcaption></figure><figure class="entry-photo"><img src="/assets/entry/place-3.jpg" alt="Lion of Belfort" width="960" height="640"><figcaption>Lion of Belfort</figcaption></figure><figure class="entry-photo"><img src="/assets/entry/place-4.jpg" alt="Hôtel du Lion Rouge, Montbéliard" width="960" height="640"><figcaption>Hôtel du Lion Rouge, Montbéliard</figcaption></figure><figure class="entry-photo"><img src="/assets/entry/place-5.jpg" alt="Belfort citadel" width="960" height="640"><figcaption>Belfort citadel</figcaption></figure></div></div></div></main>
+<main class="entry-guest" id="entry-guest" hidden><div class="entry-map-layer"><img src="/assets/entry/montbeliard-context.svg" alt="" class="entry-map-image"><div class="entry-map-fade"></div></div><header class="entry-guest-header"><div class="entry-brand">campus<span>meet</span></div></header><div class="entry-guest-body"><form id="guest-form" class="entry-card" novalidate><button id="guest-back" class="entry-back" type="button"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg>Back</button><h1>What should we call you?</h1><p class="muted">We’ll use this name for your first participant.</p><label for="guest-name">Your name</label><input id="guest-name" type="text" placeholder="Enter your name" autocomplete="nickname" maxlength="80" aria-describedby="guest-error" required><p id="guest-error" role="alert"></p><button id="guest-start" class="entry-cta" type="submit">Start planning</button><p class="entry-note">Guest access is tied to this browser.</p></form></div><p class="entry-map-credit"><a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© OpenStreetMap contributors</a> · Local context map</p></main><main class="entry-guest" id="entry-join" hidden><div class="entry-guest-body"><section class="entry-card"><h1 id="join-heading">Meeting invitation</h1><p id="join-identity"></p><p id="join-error" role="alert"></p><button type="button" class="entry-cta" id="join-action">Accept invitation</button><button type="button" class="entry-back" id="join-back">Back</button></section></div></main></div>
+<header class="top">
+  <button type="button" id="menuBtn" class="icon-btn only-mobile" aria-label="Open navigation" title="Open navigation" aria-expanded="false"><svg class="nav-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
+  <a class="brand" href="/">campus<span>meet</span></a>
+  <nav id="bar" class="bar" aria-label="Meeting steps">
+    <button type="button" data-view="plan" aria-current="page"><b>Plan</b></button>
+    <button type="button" data-view="meet" disabled><b>Meet</b></button>
+    <button type="button" data-view="track" disabled><b>Track</b></button>
+  </nav>
+  <button id="fresh-plan" class="btn primary top-new" type="button">New meeting</button>
+</header>
+<div id="shell" class="shell">
+  <nav id="rail" class="rail" aria-label="More">
+    <button type="button" data-nav="saved" aria-label="Saved meetings" title="Saved meetings"><svg class="nav-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 4.5h14v15l-7-4-7 4z"/></svg><span class="label">Saved meetings</span></button>
+    <button type="button" data-nav="help" aria-label="Help and estimates" title="Help and estimates"><svg class="nav-icon" aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.8 9a2.3 2.3 0 1 1 3.8 1.7c-.8.7-1.6 1-1.6 2.3M12 16.7h.01"/></svg><span class="label">Help and estimates</span></button>
+    <button type="button" data-nav="sources" aria-label="Data sources" title="Data sources"><svg class="nav-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M4.5 5.5h15v13h-15zM8 9h8M8 12h8M8 15h5"/></svg><span class="label">Data sources</span></button>
+    <button type="button" data-nav="matrix" aria-label="Campus Meet algorithm" title="Campus Meet algorithm"><svg class="nav-icon" aria-hidden="true" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="1"/><path d="M4 10h16M4 15h16M10 4v16M15 4v16"/></svg><span class="label">Campus Meet algorithm</span></button>
+    <span class="spacer"></span>
+    <div class="guest-profile"><button type="button" id="guest-profile-button" popovertarget="guest-profile-popover" aria-label="Guest profile"><span id="guest-profile-avatar" class="guest-avatar" aria-hidden="true"></span><span class="label" id="guest-profile-name"></span></button></div>
+    <button type="button" id="rail-toggle" aria-expanded="false" aria-label="Expand navigation" title="Expand navigation"><svg class="nav-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></svg><span class="label">Expand navigation</span></button>
+  </nav>
+  <div class="scrim" id="scrim"></div><div id="invitation-popover" popover><h2>Invite participant</h2><label for="invitation-link">Invitation link</label><input id="invitation-link" readonly><p id="invitation-copy-status" class="small muted" role="status"></p><button class="btn primary" id="copy-invitation" type="button">Copy invitation link</button><button class="btn" id="replace-invitation" type="button">Replace link</button><button class="btn" id="revoke-invitation" type="button">Revoke link</button></div><div id="guest-profile-popover" popover><strong id="guest-profile-display"></strong><p>Guest</p></div>
+  <main id="work" class="work">
+    <div class="switch only-mobile" role="group" aria-label="Show">
+      <button type="button" id="swList" data-mapmode="list" aria-pressed="true">List</button>
+      <button type="button" id="swMap" data-mapmode="map" aria-pressed="false">Map</button>
+    </div>
+    <p id="navigation-note" class="nav-feedback" role="status" hidden></p>
+    <div id="error" class="error" hidden role="alert"></div>
+    <div id="layout" class="layout">
+      <aside class="panel planner">
+        <div class="panel-title"><h1>Plan a meeting</h1><span id="count" class="badge">1 person</span></div>
+        <p id="planner-timezone" class="hint planner-timezone"></p>
+        <p id="shared-notice" class="note" hidden role="status"></p><form id="form" novalidate>
+          <div class="planner-scroll">
+            <label class="meeting-name-label" for="meeting-name">Meeting name <span class="muted">(optional)</span></label><input id="meeting-name" type="text" maxlength="100" placeholder="e.g. Project catch-up" autocomplete="off">
+            <div id="people"></div>
+            <button id="add" class="btn" type="button">+ Add a person</button>
+            <section class="options" aria-label="Meeting preferences">
+              <div class="duration-row">
+                <label for="duration">Meeting length</label>
+                <div class="duration-value"><input id="duration" type="number" min="0" max="240" value="10" required><span>minutes</span></div>
+              </div>
+              <details class="place-picker">
+                <summary><span>Choose places</span><span id="candidate-count" class="place-count">0 selected</span></summary>
+                <fieldset><legend class="sr-only">Choose places</legend><div id="candidates"></div></fieldset>
+              </details>
+              <details class="advanced">
+              <summary><span>Advanced settings</span><span class="advanced-hint">Objective, limits and access</span></summary>
+              <label for="objective">How to choose the destination</label>
+              <select id="objective" aria-describedby="objective-help"><option value="earliest" selected>Meet together as early as possible</option><option value="minimax">Minimize the longest individual journey</option></select>
+              <p id="objective-help" class="hint">Uses each person’s departure time to choose the earliest time everyone can gather. All journeys must meet the travel limits, and everyone must have enough time for the meeting.</p>
+              <label for="horizon">Look for journeys within (hours)</label>
+              <input id="horizon" type="number" min="0.5" max="3" step="0.5" value="3" required>
+              <p class="hint">This search limit is separate from meeting length.</p>
+              <div class="two"><div><label for="bus-buffer">At bus stop early (min)</label><input id="bus-buffer" type="number" min="0" max="30" value="1" required></div><div><label for="train-buffer">At train early (min)</label><input id="train-buffer" type="number" min="0" max="30" value="2" required></div></div>
+              <p class="hint">Boarding preparation is included in journey waiting and is not added twice.</p>
+              <label class="check consent"><input id="estimates" type="checkbox" checked><span>Allow modelled access<small>Uncheck for source-only routing. Shared access allowances count toward boarding preparation. Room 212 travel is a separate user estimate.</small></span></label>
+              </details>
+            </section>
+          </div>
+          <div class="planner-actions">
+            <button type="button" class="btn" id="save-shared">Save shared draft</button><button type="button" class="btn" id="save-shared-options" hidden>Save meeting options</button><button id="calculate" class="btn primary" type="submit">Find meeting place</button>
+            <p id="working" class="hint" role="status"></p>
+          </div>
+        </form>
+      </aside>
+      <section class="map-panel panel" aria-label="Map">
+        <h2 id="map-title" class="sr-only">Your group’s starting places</h2>
+        <div class="map-wrap"><div id="map" aria-label="Interactive OpenStreetMap map"></div>
+          <div class="map-top"><button type="button" id="starts-view" class="btn">Show all starts</button><button type="button" id="campus-view" class="btn">Campus</button><button type="button" id="region-view" class="btn">Both cities</button></div>
+          <details class="map-key"><summary>Map key</summary><div class="map-legend"><span><i class="key walk"></i>Mapped walking path</span><span><i class="key bus"></i>Bus route shape</span><span><i class="key train"></i>Train link · schematic</span><span><i class="key access"></i>Estimated access · schematic</span></div></details>
+          <div id="map-note" class="map-note">Planning · choose your group’s starting places</div>
+        </div>
+      </section>
+    </div>
+    <section id="results" class="panel result-section" aria-live="polite"><p class="eyebrow">NEW MEETING</p><h2>Where will you come together?</h2><p>Choose your starting places and current availability, then calculate a new meeting.</p></section>
+    <section id="saved-panel" class="panel saved-panel" hidden>
+      <div class="between"><div><p class="eyebrow">SAVED PLANS</p><h1>Saved meetings</h1></div></div>
+      <p class="hint">Resume opens the original stored result and progress. Historical plans remain unchanged until you explicitly recalculate.</p>
+      <div id="saved-list" class="saved-list"></div>
+      <p id="saved-empty" class="note" hidden>No saved meetings yet. Every successful calculation is saved automatically.</p>
+    </section>
+    <section id="feature-page" class="feature-page" hidden>
+      <section id="help-panel" class="panel help-panel" hidden>
+        <p class="eyebrow">PLANNING NOTES</p><h1>Help and estimates</h1>
+        <details class="timezone-help"><summary>Times and timezone</summary><p id="timezone-note"></p></details><p>Earliest departure means a person may leave then or later. Available until is the latest time their meeting may finish. The journey horizon is a separate limit from meeting duration.</p>
+        <p>Walking is always included; bus and train are optional. Modelled access can be enabled for new plans, but estimates and Room 212 availability are not automatically verified. Everyone must have enough shared time after the last arrival for the meeting duration.</p>
+        <p>Mapped walking times use retained geometry and a model speed. Access allowances are disclosed estimates, not surveyed entrances. Timetable services are dated snapshots, not live updates.</p>
+        <p>Progress is entered manually. Forecasts are conditional on reports; uncertainty does not confirm a missed service or arrival. Room 212 is not booked or checked automatically.</p>
+      </section>
+      <details id="evidence" class="panel evidence">
+        <summary>Data sources, estimates and remaining work</summary>
+        <p>Official schedules are a local snapshot, not live service. Service dates and exceptions are applied; disruptions and cancellations are not updated automatically. Candidate waiting suitability and building opening conditions need confirmation.</p>
+        <div class="network-stats" id="stats"></div><p class="hint" id="tile-status">Map data © OpenStreetMap contributors. Positions come from OSM or official GTFS; the Room 212 marker uses the building’s approximate position. Train/access dashes are schematic, not surveyed geometry. Raster tiles require internet; stored routes and local context do not.</p><div id="source-list"></div><h2>Still to confirm</h2><ul id="missing"></ul>
+        <h2>Room 212</h2><p>User-provided planning estimate: 90 seconds for the COMPLETE outbound connection from Room 212 to the existing Building C outside-path point (c_path). This replaces the old combined indoor/exit assumption. Distance and geometry remain unknown; the estimate is opt-in. Reverse-direction costs remain separate earlier estimates, not an inferred 90 seconds. No further indoor investigation is required for this stage.</p>
+        <p><a href="/docs/DATA.md">Read the data and timetable policy</a> · <a href="/docs/REPORT.md">Project explanation</a></p>
+      </details>
+      <section id="matrix-inspector" class="panel" hidden>
+        <h1>Campus Meet algorithm</h1>
+        <p>Locations and connections form a network. The calculation repeatedly checks whether travelling through an intermediate point improves a route, until a full pass finds no improvement.</p>
+        <p>Transit journeys include dated departures and arrivals. Eligible meeting places are compared using the selected objective, each participant’s availability and the required meeting duration.</p>
+        <p>Earliest gathering chooses the earliest time everyone can be together. Minimax instead minimizes the longest individual journey; with different departure times, it may gather the group later.</p>
+        <p class="hint">The walking matrix inspector below shows the walking calculation, not the complete multimodal calculation.</p>
+        <details class="algorithm-technical"><summary>Walking matrix inspector and access accounting</summary>
+        <p>Direct connections form the initial matrix. Complete X–Y–Z passes improve route costs until unchanged; distances and instructions follow the selected edge sequence. Two accounting states record whether a transfer’s shared 60-second access allowance has been paid. These states are not extra physical places.</p>
+        <label class="check"><input type="checkbox" id="matrix-estimates">Include modelled access in walking inspection</label>
+        <p class="hint">This inspection has its own access setting. Including estimates does not verify a doorway, crossing or platform link. Transit uses a dated event network with the same repeated improvement method.</p>
+        <button type="button" id="matrix-load" class="btn">Inspect walking graph and matrices</button>
+        <p id="matrix-info" class="hint"></p>
+        <details id="matrix-graph"><summary>1. Direct walking connections</summary><div id="matrix-edges" class="scroll"></div></details>
+        <div class="two"><div><label for="matrix-origin">From</label><select id="matrix-origin"></select></div><div><label for="matrix-destination">To</label><select id="matrix-destination"></select></div></div>
+        <label for="matrix-stage">2. Matrix stage</label><select id="matrix-stage" aria-label="Matrix stage"><option value="initial">Initial adjacency</option><option value="completed">Completed routes</option></select>
+        <div id="matrix" class="scroll"></div><h2>3. Selected route and concatenated instructions</h2><pre id="matrix-detail"></pre>
+        </details>
+      </section>
+    </section>
+  </main>
+</div>
+<footer><span>Mobilities in Smart Cities · Ayetolou Cynthia &amp; Abiona Boluwatife · Professor Philippe Canalda</span></footer>
+</body>
+</html>

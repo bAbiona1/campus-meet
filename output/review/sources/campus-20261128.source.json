@@ -1,0 +1,21 @@
+{
+  "url": "https://api.openstreetmap.org/api/0.6/map?bbox=6.8005,47.4935,6.8065,47.4970",
+  "bytes": 628229,
+  "sha256": "9daa110f1b917bff4395dd42aafcda2b1f54ceeaa8e4b2b92122d1dec8f41956",
+  "headers": {
+    "Date": "Sat, 28 Nov 2026 17:49:55 GMT"
+  },
+  "osm_attributes": {
+    "version": "0.6",
+    "generator": "openstreetmap-cgimap 2.1.1 (2261365 spike-08.openstreetmap.org)",
+    "copyright": "OpenStreetMap and contributors",
+    "attribution": "http://www.openstreetmap.org/copyright",
+    "license": "http://opendatacommons.org/licenses/odbl/1-0/"
+  },
+  "meta": [],
+  "counts": {
+    "node": 2256,
+    "way": 349,
+    "relation": 10
+  }
+}

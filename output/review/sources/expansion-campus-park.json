@@ -1,0 +1,1544 @@
+[
+  {
+    "origin": "grand_amphi_outside",
+    "destination": "rose",
+    "requested": [
+      [
+        47.4948964,
+        6.8038663
+      ],
+      [
+        47.5054714,
+        6.798707
+      ]
+    ],
+    "geometry": [
+      [
+        47.494896,
+        6.803866
+      ],
+      [
+        47.494883,
+        6.803798
+      ],
+      [
+        47.494831,
+        6.803546
+      ],
+      [
+        47.495091,
+        6.803446
+      ],
+      [
+        47.495364,
+        6.803339
+      ],
+      [
+        47.495623,
+        6.803238
+      ],
+      [
+        47.495601,
+        6.803127
+      ],
+      [
+        47.49585,
+        6.803019
+      ],
+      [
+        47.496073,
+        6.802922
+      ],
+      [
+        47.496234,
+        6.802857
+      ],
+      [
+        47.49657,
+        6.802719
+      ],
+      [
+        47.496681,
+        6.802673
+      ],
+      [
+        47.496754,
+        6.802642
+      ],
+      [
+        47.496772,
+        6.802635
+      ],
+      [
+        47.496811,
+        6.80262
+      ],
+      [
+        47.497276,
+        6.802436
+      ],
+      [
+        47.497362,
+        6.802402
+      ],
+      [
+        47.497439,
+        6.802367
+      ],
+      [
+        47.497929,
+        6.802146
+      ],
+      [
+        47.497964,
+        6.802132
+      ],
+      [
+        47.498582,
+        6.801854
+      ],
+      [
+        47.498592,
+        6.801925
+      ],
+      [
+        47.498658,
+        6.8019
+      ],
+      [
+        47.498717,
+        6.80193
+      ],
+      [
+        47.498797,
+        6.801991
+      ],
+      [
+        47.498826,
+        6.802061
+      ],
+      [
+        47.498837,
+        6.802131
+      ],
+      [
+        47.498868,
+        6.802116
+      ],
+      [
+        47.498902,
+        6.802099
+      ],
+      [
+        47.498941,
+        6.802082
+      ],
+      [
+        47.499014,
+        6.802345
+      ],
+      [
+        47.499028,
+        6.802393
+      ],
+      [
+        47.499153,
+        6.802477
+      ],
+      [
+        47.499241,
+        6.80249
+      ],
+      [
+        47.499271,
+        6.802589
+      ],
+      [
+        47.499293,
+        6.802691
+      ],
+      [
+        47.500209,
+        6.802224
+      ],
+      [
+        47.500305,
+        6.802279
+      ],
+      [
+        47.500341,
+        6.802316
+      ],
+      [
+        47.500398,
+        6.802325
+      ],
+      [
+        47.500564,
+        6.802243
+      ],
+      [
+        47.500792,
+        6.802149
+      ],
+      [
+        47.500944,
+        6.802121
+      ],
+      [
+        47.500985,
+        6.802154
+      ],
+      [
+        47.501177,
+        6.802524
+      ],
+      [
+        47.501737,
+        6.803178
+      ],
+      [
+        47.501977,
+        6.803431
+      ],
+      [
+        47.502227,
+        6.803648
+      ],
+      [
+        47.502613,
+        6.803919
+      ],
+      [
+        47.503245,
+        6.804338
+      ],
+      [
+        47.503489,
+        6.804396
+      ],
+      [
+        47.503595,
+        6.804424
+      ],
+      [
+        47.503693,
+        6.804459
+      ],
+      [
+        47.503874,
+        6.804539
+      ],
+      [
+        47.50414,
+        6.804652
+      ],
+      [
+        47.50426,
+        6.804688
+      ],
+      [
+        47.504338,
+        6.804699
+      ],
+      [
+        47.504393,
+        6.804694
+      ],
+      [
+        47.504455,
+        6.804664
+      ],
+      [
+        47.504478,
+        6.804647
+      ],
+      [
+        47.504531,
+        6.804591
+      ],
+      [
+        47.504612,
+        6.804583
+      ],
+      [
+        47.504989,
+        6.804541
+      ],
+      [
+        47.505089,
+        6.80453
+      ],
+      [
+        47.505079,
+        6.804433
+      ],
+      [
+        47.504936,
+        6.804458
+      ],
+      [
+        47.504939,
+        6.804401
+      ],
+      [
+        47.504959,
+        6.804298
+      ],
+      [
+        47.504991,
+        6.80417
+      ],
+      [
+        47.504995,
+        6.804125
+      ],
+      [
+        47.504999,
+        6.803991
+      ],
+      [
+        47.505015,
+        6.803765
+      ],
+      [
+        47.505025,
+        6.803631
+      ],
+      [
+        47.505026,
+        6.803481
+      ],
+      [
+        47.505008,
+        6.803325
+      ],
+      [
+        47.505016,
+        6.802919
+      ],
+      [
+        47.505067,
+        6.802923
+      ],
+      [
+        47.505063,
+        6.80286
+      ],
+      [
+        47.505068,
+        6.802804
+      ],
+      [
+        47.505082,
+        6.802761
+      ],
+      [
+        47.505098,
+        6.802719
+      ],
+      [
+        47.505118,
+        6.802681
+      ],
+      [
+        47.505146,
+        6.802655
+      ],
+      [
+        47.505181,
+        6.802634
+      ],
+      [
+        47.505214,
+        6.802626
+      ],
+      [
+        47.505267,
+        6.802614
+      ],
+      [
+        47.505285,
+        6.802502
+      ],
+      [
+        47.505292,
+        6.802406
+      ],
+      [
+        47.505316,
+        6.801958
+      ],
+      [
+        47.505368,
+        6.800971
+      ],
+      [
+        47.505376,
+        6.800819
+      ],
+      [
+        47.505385,
+        6.800734
+      ],
+      [
+        47.50542,
+        6.80041
+      ],
+      [
+        47.505432,
+        6.800084
+      ],
+      [
+        47.505457,
+        6.799398
+      ],
+      [
+        47.505499,
+        6.798814
+      ],
+      [
+        47.505482,
+        6.798789
+      ],
+      [
+        47.505464,
+        6.798742
+      ],
+      [
+        47.505471,
+        6.798707
+      ],
+      [
+        47.505471,
+        6.798707
+      ]
+    ],
+    "snap_gaps": [
+      0.05,
+      0.044
+    ],
+    "service_metres": 1784.0,
+    "service_seconds": 1362.082,
+    "model_seconds": 1371.183,
+    "maneuvers": [
+      {
+        "type": 1,
+        "instruction": "Walk west on the walkway.",
+        "verbal_succinct_transition_instruction": "Walk west. Then Turn right onto Allée Auguste L'Épée.",
+        "verbal_pre_transition_instruction": "Walk west on the walkway. Then Turn right onto Allée Auguste L'Épée.",
+        "verbal_post_transition_instruction": "Continue for 30 meters.",
+        "bearing_after": 254,
+        "time": 19.473,
+        "length": 0.025,
+        "cost": 19.473,
+        "begin_shape_index": 0,
+        "end_shape_index": 2,
+        "rough": true,
+        "verbal_multi_cue": true,
+        "travel_mode": "pedestrian",
+        "travel_type": "foot"
+      },
+      {
+        "type": 10,
+        "instruction": "Turn right onto Allée Auguste L'Épée.",
+        "verbal_transition_alert_instruction": "Turn right onto Allée Auguste L'Épée.",
+        "verbal_succinct_transition_instruction": "Turn right.",
+        "verbal_pre_transition_instruction": "Turn right onto Allée Auguste L'Épée.",
+        "verbal_post_transition_instruction": "Continue for 90 meters.",
+        "street_names": [
+          "Allée Auguste L'Épée"
+        ],
+        "bearing_before": 253,
+        "bearing_after": 345,
+        "time": 66.953,
+        "length": 0.092,
+        "cost": 71.953,
+        "begin_shape_index": 2,
+        "end_shape_index": 5,
+        "travel_mode": "pedestrian",
+        "travel_type": "foot"
+      },
+      {
+        "type": 15,
+        "instruction": "Turn left onto Cours Louis le Prince-Ringuet.",
+        "verbal_transition_alert_instruction": "Turn left onto Cours Louis le Prince-Ringuet.",
+        "verbal_succinct_transition_instruction": "Turn left. Then Turn right onto Avenue Léon Blum.",
+        "verbal_pre_transition_instruction": "Turn left onto Cours Louis le Prince-Ringuet. Then Turn right onto Avenue Léon Blum.",
+        "verbal_post_transition_instruction": "Continue for less than 10 meters.",
+        "street_names": [
+          "Cours Louis le Prince-Ringuet"
+        ],
+        "bearing_before": 345,
+        "bearing_after": 254,
+        "time": 6.923,
+        "length": 0.009,
+        "cost": 11.923,
+        "begin_shape_index": 5,
+        "end_shape_index": 6,
+        "verbal_multi_cue": true,
+        "travel_mode": "pedestrian",
+        "travel_type": "foot"
+      },
+      {
+        "type": 10,
+        "instruction": "Turn right onto Avenue Léon Blum.",
+        "verbal_transition_alert_instruction": "Turn right onto Avenue Léon Blum.",
+        "verbal_succinct_transition_instruction": "Turn right.",
+        "verbal_pre_transition_instruction": "Turn right onto Avenue Léon Blum.",
+        "verbal_post_transition_instruction": "Continue for 300 meters.",
+        "street_names": [
+          "Avenue Léon Blum"
+        ],
+        "bearing_before": 254,
+        "bearing_after": 344,
+        "time": 267.369,
+        "length": 0.346,
+        "cost": 272.369,
+        "begin_shape_index": 6,
+        "end_shape_index": 20,
+        "travel_mode": "pedestrian",
+        "travel_type": "foot"
+      },
+      {
+        "type": 9,
+        "instruction": "Bear right onto the walkway.",
+        "verbal_transition_alert_instruction": "Bear right onto the walkway.",
+        "verbal_succinct_transition_instruction": "Bear right.",
+        "verbal_pre_transition_instruction": "Bear right onto the walkway.",
+        "verbal_post_transition_instruction": "Continue for 40 meters.",
+        "bearing_before": 343,
+        "bearing_after": 22,
+        "time": 33.292,
+        "length": 0.042,
+        "cost": 44.315,
+        "begin_shape_index": 20,
+        "end_shape_index": 26,
+        "travel_mode": "pedestrian",
+        "travel_type": "foot"
+      },
+      {
+        "type": 15,
+        "instruction": "Turn left onto the crosswalk.",
+        "verbal_transition_alert_instruction": "Turn left onto the crosswalk.",
+        "verbal_succinct_transition_instruction": "Turn left. Then, in 10 meters, Turn right.",
+        "verbal_pre_transition_instruction": "Turn left onto the crosswalk. Then, in 10 meters, Turn right.",
+        "verbal_post_transition_instruction": "Continue for 10 meters.",
+        "bearing_before": 58,
+        "bearing_after": 342,
+        "time": 13.23,
+        "length": 0.012,
+        "cost": 13.23,
+        "begin_shape_index": 26,
+        "end_shape_index": 29,
+        "verbal_multi_cue": true,
+        "travel_mode": "pedestrian",
+        "travel_type": "foot"
+      },
+      {
+        "type": 10,
+        "instruction": "Turn right.",
+        "verbal_transition_alert_instruction": "Turn right.",
+        "verbal_succinct_transition_instruction": "Turn right.",
+        "verbal_pre_transition_instruction": "Turn right.",
+        "verbal_post_transition_instruction": "Continue for 70 meters.",
+        "bearing_before": 344,
+        "bearing_after": 68,
+        "time": 53.323,
+        "length": 0.065,
+        "cost": 53.323,
+        "begin_shape_index": 29,
+        "end_shape_index": 35,
+        "travel_mode": "pedestrian",
+        "travel_type": "foot"
+      },
+      {
+        "type": 15,
+        "instruction": "Turn left.",
+        "verbal_transition_alert_instruction": "Turn left.",
+        "verbal_succinct_transition_instruction": "Turn left.",
+        "verbal_pre_transition_instruction": "Turn left.",
+        "verbal_post_transition_instruction": "Continue for 200 meters.",
+        "bearing_before": 72,
+        "bearing_after": 341,
+        "time": 170.661,
+        "length": 0.234,
+        "cost": 173.504,
+        "begin_shape_index": 35,
+        "end_shape_index": 44,
+        "travel_mode": "pedestrian",
+        "travel_type": "foot"
+      },
+      {
+        "type": 23,
+        "instruction": "Keep right at the fork.",
+        "verbal_transition_alert_instruction": "Keep right at the fork.",
+        "verbal_pre_transition_instruction": "Keep right at the fork.",
+        "verbal_post_transition_instruction": "Continue for 400 meters.",
+        "bearing_before": 52,
+        "bearing_after": 38,
+        "time": 302.476,
+        "length": 0.418,
+        "cost": 320.898,
+        "begin_shape_index": 44,
+        "end_shape_index": 60,
+        "travel_mode": "pedestrian",
+        "travel_type": "foot"
+      },
+      {
+        "type": 9,
+        "instruction": "Bear right onto EV6.",
+        "verbal_transition_alert_instruction": "Bear right onto EV6.",
+        "verbal_succinct_transition_instruction": "Bear right.",
+        "verbal_pre_transition_instruction": "Bear right onto EV6.",
+        "verbal_post_transition_instruction": "Continue for 60 meters.",
+        "street_names": [
+          "EV6"
+        ],
+        "bearing_before": 325,
+        "bearing_after": 356,
+        "time": 47.692,
+        "length": 0.062,
+        "cost": 52.692,
+        "begin_shape_index": 60,
+        "end_shape_index": 63,
+        "travel_mode": "pedestrian",
+        "travel_type": "foot"
+      },
+      {
+        "type": 40,
+        "instruction": "Take the stairs.",
+        "verbal_transition_alert_instruction": "Take the stairs.",
+        "verbal_pre_transition_instruction": "Take the stairs.",
+        "verbal_post_transition_instruction": "Continue for 20 meters.",
+        "bearing_before": 356,
+        "bearing_after": 260,
+        "time": 16.276,
+        "length": 0.023,
+        "cost": 46.276,
+        "begin_shape_index": 63,
+        "end_shape_index": 65,
+        "travel_mode": "pedestrian",
+        "travel_type": "foot"
+      },
+      {
+        "type": 10,
+        "instruction": "Turn right.",
+        "verbal_transition_alert_instruction": "Turn right.",
+        "verbal_succinct_transition_instruction": "Turn right.",
+        "verbal_pre_transition_instruction": "Turn right.",
+        "verbal_post_transition_instruction": "Continue for 30 meters.",
+        "bearing_before": 173,
+        "bearing_after": 283,
+        "time": 22.0,
+        "length": 0.026,
+        "cost": 22.0,
+        "begin_shape_index": 65,
+        "end_shape_index": 69,
+        "travel_mode": "pedestrian",
+        "travel_type": "foot"
+      },
+      {
+        "type": 16,
+        "instruction": "Bear left onto Impasse de la Presqu'Île.",
+        "verbal_transition_alert_instruction": "Bear left onto Impasse de la Presqu'Île.",
+        "verbal_succinct_transition_instruction": "Bear left.",
+        "verbal_pre_transition_instruction": "Bear left onto Impasse de la Presqu'Île.",
+        "verbal_post_transition_instruction": "Continue for 90 meters.",
+        "street_names": [
+          "Impasse de la Presqu'Île"
+        ],
+        "bearing_before": 287,
+        "bearing_after": 274,
+        "time": 65.353,
+        "length": 0.09,
+        "cost": 70.353,
+        "begin_shape_index": 69,
+        "end_shape_index": 75,
+        "travel_mode": "pedestrian",
+        "travel_type": "foot"
+      },
+      {
+        "type": 10,
+        "instruction": "Turn right onto the walkway.",
+        "verbal_transition_alert_instruction": "Turn right onto the walkway.",
+        "verbal_succinct_transition_instruction": "Turn right.",
+        "verbal_pre_transition_instruction": "Turn right onto the walkway.",
+        "verbal_post_transition_instruction": "Continue for 40 meters.",
+        "bearing_before": 272,
+        "bearing_after": 3,
+        "time": 31.353,
+        "length": 0.043,
+        "cost": 36.353,
+        "begin_shape_index": 75,
+        "end_shape_index": 85,
+        "rough": true,
+        "travel_mode": "pedestrian",
+        "travel_type": "foot"
+      },
+      {
+        "type": 15,
+        "instruction": "Turn left onto the walkway.",
+        "verbal_transition_alert_instruction": "Turn left onto the walkway.",
+        "verbal_succinct_transition_instruction": "Turn left.",
+        "verbal_pre_transition_instruction": "Turn left onto the walkway.",
+        "verbal_post_transition_instruction": "Continue for 100 meters.",
+        "bearing_before": 351,
+        "bearing_after": 283,
+        "time": 123.861,
+        "length": 0.135,
+        "cost": 132.494,
+        "begin_shape_index": 85,
+        "end_shape_index": 90,
+        "rough": true,
+        "travel_mode": "pedestrian",
+        "travel_type": "foot"
+      },
+      {
+        "type": 40,
+        "instruction": "Take the stairs.",
+        "verbal_transition_alert_instruction": "Take the stairs.",
+        "verbal_pre_transition_instruction": "Take the stairs. Then Continue on the walkway.",
+        "verbal_post_transition_instruction": "Continue for less than 10 meters.",
+        "bearing_before": 274,
+        "bearing_after": 279,
+        "time": 5.384,
+        "length": 0.007,
+        "cost": 35.384,
+        "begin_shape_index": 90,
+        "end_shape_index": 91,
+        "verbal_multi_cue": true,
+        "travel_mode": "pedestrian",
+        "travel_type": "foot"
+      },
+      {
+        "type": 8,
+        "instruction": "Continue on the walkway.",
+        "verbal_transition_alert_instruction": "Continue on the walkway.",
+        "verbal_pre_transition_instruction": "Continue on the walkway.",
+        "verbal_post_transition_instruction": "Continue for 200 meters.",
+        "bearing_before": 279,
+        "bearing_after": 279,
+        "time": 116.454,
+        "length": 0.154,
+        "cost": 116.454,
+        "begin_shape_index": 91,
+        "end_shape_index": 99,
+        "travel_mode": "pedestrian",
+        "travel_type": "foot"
+      },
+      {
+        "type": 4,
+        "instruction": "You have arrived at your destination.",
+        "verbal_transition_alert_instruction": "You will arrive at your destination.",
+        "verbal_pre_transition_instruction": "You have arrived at your destination.",
+        "bearing_before": 288,
+        "time": 0.0,
+        "length": 0.0,
+        "cost": 0.0,
+        "begin_shape_index": 99,
+        "end_shape_index": 99,
+        "travel_mode": "pedestrian",
+        "travel_type": "foot"
+      }
+    ],
+    "source_file": "expansion-route-grand_amphi_outside--rose.json",
+    "profile": {
+      "locations": [
+        {
+          "lat": 47.4948964,
+          "lon": 6.8038663,
+          "preferred_layer": 0,
+          "search_filter": {
+            "exclude_tunnel": true,
+            "exclude_steps": true
+          },
+          "node_snap_tolerance": 0
+        },
+        {
+          "lat": 47.5054714,
+          "lon": 6.798707,
+          "preferred_layer": 0,
+          "search_filter": {
+            "exclude_tunnel": true,
+            "exclude_steps": true
+          },
+          "node_snap_tolerance": 0
+        }
+      ],
+      "costing": "pedestrian",
+      "costing_options": {
+        "pedestrian": {
+          "walking_speed": 4.68
+        }
+      },
+      "units": "kilometers",
+      "language": "en-US"
+    },
+    "collected": "2026-11-29T05:07:41.873108+00:00"
+  },
+  {
+    "origin": "rose",
+    "destination": "grand_amphi_outside",
+    "requested": [
+      [
+        47.5054714,
+        6.798707
+      ],
+      [
+        47.4948964,
+        6.8038663
+      ]
+    ],
+    "geometry": [
+      [
+        47.505471,
+        6.798707
+      ],
+      [
+        47.505471,
+        6.798707
+      ],
+      [
+        47.505464,
+        6.798742
+      ],
+      [
+        47.505482,
+        6.798789
+      ],
+      [
+        47.505499,
+        6.798814
+      ],
+      [
+        47.505457,
+        6.799398
+      ],
+      [
+        47.505432,
+        6.800084
+      ],
+      [
+        47.50542,
+        6.80041
+      ],
+      [
+        47.505385,
+        6.800734
+      ],
+      [
+        47.505376,
+        6.800819
+      ],
+      [
+        47.505368,
+        6.800971
+      ],
+      [
+        47.505316,
+        6.801958
+      ],
+      [
+        47.505292,
+        6.802406
+      ],
+      [
+        47.505285,
+        6.802502
+      ],
+      [
+        47.505267,
+        6.802614
+      ],
+      [
+        47.505214,
+        6.802626
+      ],
+      [
+        47.505181,
+        6.802634
+      ],
+      [
+        47.505146,
+        6.802655
+      ],
+      [
+        47.505118,
+        6.802681
+      ],
+      [
+        47.505098,
+        6.802719
+      ],
+      [
+        47.505082,
+        6.802761
+      ],
+      [
+        47.505068,
+        6.802804
+      ],
+      [
+        47.505063,
+        6.80286
+      ],
+      [
+        47.505067,
+        6.802923
+      ],
+      [
+        47.505016,
+        6.802919
+      ],
+      [
+        47.505008,
+        6.803325
+      ],
+      [
+        47.505026,
+        6.803481
+      ],
+      [
+        47.505025,
+        6.803631
+      ],
+      [
+        47.505015,
+        6.803765
+      ],
+      [
+        47.504999,
+        6.803991
+      ],
+      [
+        47.504995,
+        6.804125
+      ],
+      [
+        47.504991,
+        6.80417
+      ],
+      [
+        47.504959,
+        6.804298
+      ],
+      [
+        47.504939,
+        6.804401
+      ],
+      [
+        47.504936,
+        6.804458
+      ],
+      [
+        47.505079,
+        6.804433
+      ],
+      [
+        47.505089,
+        6.80453
+      ],
+      [
+        47.504989,
+        6.804541
+      ],
+      [
+        47.504612,
+        6.804583
+      ],
+      [
+        47.504531,
+        6.804591
+      ],
+      [
+        47.504478,
+        6.804647
+      ],
+      [
+        47.504455,
+        6.804664
+      ],
+      [
+        47.504393,
+        6.804694
+      ],
+      [
+        47.504338,
+        6.804699
+      ],
+      [
+        47.50426,
+        6.804688
+      ],
+      [
+        47.50414,
+        6.804652
+      ],
+      [
+        47.503874,
+        6.804539
+      ],
+      [
+        47.503693,
+        6.804459
+      ],
+      [
+        47.503595,
+        6.804424
+      ],
+      [
+        47.503489,
+        6.804396
+      ],
+      [
+        47.503245,
+        6.804338
+      ],
+      [
+        47.502613,
+        6.803919
+      ],
+      [
+        47.502227,
+        6.803648
+      ],
+      [
+        47.501977,
+        6.803431
+      ],
+      [
+        47.501737,
+        6.803178
+      ],
+      [
+        47.501177,
+        6.802524
+      ],
+      [
+        47.500985,
+        6.802154
+      ],
+      [
+        47.500944,
+        6.802121
+      ],
+      [
+        47.500792,
+        6.802149
+      ],
+      [
+        47.500564,
+        6.802243
+      ],
+      [
+        47.500398,
+        6.802325
+      ],
+      [
+        47.500341,
+        6.802316
+      ],
+      [
+        47.500305,
+        6.802279
+      ],
+      [
+        47.500209,
+        6.802224
+      ],
+      [
+        47.499293,
+        6.802691
+      ],
+      [
+        47.499271,
+        6.802589
+      ],
+      [
+        47.499241,
+        6.80249
+      ],
+      [
+        47.499153,
+        6.802477
+      ],
+      [
+        47.499028,
+        6.802393
+      ],
+      [
+        47.499014,
+        6.802345
+      ],
+      [
+        47.498941,
+        6.802082
+      ],
+      [
+        47.498902,
+        6.802099
+      ],
+      [
+        47.498868,
+        6.802116
+      ],
+      [
+        47.498837,
+        6.802131
+      ],
+      [
+        47.498826,
+        6.802061
+      ],
+      [
+        47.498797,
+        6.801991
+      ],
+      [
+        47.498717,
+        6.80193
+      ],
+      [
+        47.498658,
+        6.8019
+      ],
+      [
+        47.498592,
+        6.801925
+      ],
+      [
+        47.498582,
+        6.801854
+      ],
+      [
+        47.497964,
+        6.802132
+      ],
+      [
+        47.497929,
+        6.802146
+      ],
+      [
+        47.497439,
+        6.802367
+      ],
+      [
+        47.497362,
+        6.802402
+      ],
+      [
+        47.497276,
+        6.802436
+      ],
+      [
+        47.496811,
+        6.80262
+      ],
+      [
+        47.496772,
+        6.802635
+      ],
+      [
+        47.496754,
+        6.802642
+      ],
+      [
+        47.496681,
+        6.802673
+      ],
+      [
+        47.49657,
+        6.802719
+      ],
+      [
+        47.496234,
+        6.802857
+      ],
+      [
+        47.496073,
+        6.802922
+      ],
+      [
+        47.49585,
+        6.803019
+      ],
+      [
+        47.495601,
+        6.803127
+      ],
+      [
+        47.495623,
+        6.803238
+      ],
+      [
+        47.495364,
+        6.803339
+      ],
+      [
+        47.495091,
+        6.803446
+      ],
+      [
+        47.494831,
+        6.803546
+      ],
+      [
+        47.494883,
+        6.803798
+      ],
+      [
+        47.494896,
+        6.803866
+      ],
+      [
+        47.494896,
+        6.803866
+      ]
+    ],
+    "snap_gaps": [
+      0.044,
+      0.05
+    ],
+    "service_metres": 1784.0,
+    "service_seconds": 1520.604,
+    "model_seconds": 1371.183,
+    "maneuvers": [
+      {
+        "type": 1,
+        "instruction": "Walk east on the walkway.",
+        "verbal_succinct_transition_instruction": "Walk east.",
+        "verbal_pre_transition_instruction": "Walk east on the walkway.",
+        "verbal_post_transition_instruction": "Continue for 200 meters.",
+        "bearing_after": 108,
+        "time": 122.962,
+        "length": 0.154,
+        "cost": 122.962,
+        "begin_shape_index": 0,
+        "end_shape_index": 8,
+        "travel_mode": "pedestrian",
+        "travel_type": "foot"
+      },
+      {
+        "type": 40,
+        "instruction": "Take the stairs.",
+        "verbal_transition_alert_instruction": "Take the stairs.",
+        "verbal_pre_transition_instruction": "Take the stairs. Then Continue on the walkway.",
+        "verbal_post_transition_instruction": "Continue for less than 10 meters.",
+        "bearing_before": 99,
+        "bearing_after": 99,
+        "time": 5.384,
+        "length": 0.007,
+        "cost": 35.384,
+        "begin_shape_index": 8,
+        "end_shape_index": 9,
+        "verbal_multi_cue": true,
+        "travel_mode": "pedestrian",
+        "travel_type": "foot"
+      },
+      {
+        "type": 8,
+        "instruction": "Continue on the walkway.",
+        "verbal_transition_alert_instruction": "Continue on the walkway.",
+        "verbal_pre_transition_instruction": "Continue on the walkway.",
+        "verbal_post_transition_instruction": "Continue for 100 meters.",
+        "bearing_before": 99,
+        "bearing_after": 94,
+        "time": 96.23,
+        "length": 0.135,
+        "cost": 101.272,
+        "begin_shape_index": 9,
+        "end_shape_index": 14,
+        "rough": true,
+        "travel_mode": "pedestrian",
+        "travel_type": "foot"
+      },
+      {
+        "type": 10,
+        "instruction": "Turn right onto the walkway.",
+        "verbal_transition_alert_instruction": "Turn right onto the walkway.",
+        "verbal_succinct_transition_instruction": "Turn right.",
+        "verbal_pre_transition_instruction": "Turn right onto the walkway.",
+        "verbal_post_transition_instruction": "Continue for 40 meters.",
+        "bearing_before": 103,
+        "bearing_after": 171,
+        "time": 35.23,
+        "length": 0.043,
+        "cost": 35.23,
+        "begin_shape_index": 14,
+        "end_shape_index": 24,
+        "rough": true,
+        "travel_mode": "pedestrian",
+        "travel_type": "foot"
+      },
+      {
+        "type": 15,
+        "instruction": "Turn left onto Impasse de la Presqu'Île.",
+        "verbal_transition_alert_instruction": "Turn left onto Impasse de la Presqu'Île.",
+        "verbal_succinct_transition_instruction": "Turn left.",
+        "verbal_pre_transition_instruction": "Turn left onto Impasse de la Presqu'Île.",
+        "verbal_post_transition_instruction": "Continue for 90 meters.",
+        "street_names": [
+          "Impasse de la Presqu'Île"
+        ],
+        "bearing_before": 183,
+        "bearing_after": 92,
+        "time": 74.076,
+        "length": 0.09,
+        "cost": 79.076,
+        "begin_shape_index": 24,
+        "end_shape_index": 30,
+        "travel_mode": "pedestrian",
+        "travel_type": "foot"
+      },
+      {
+        "type": 9,
+        "instruction": "Bear right.",
+        "verbal_transition_alert_instruction": "Bear right.",
+        "verbal_succinct_transition_instruction": "Bear right.",
+        "verbal_pre_transition_instruction": "Bear right.",
+        "verbal_post_transition_instruction": "Continue for 30 meters.",
+        "bearing_before": 94,
+        "bearing_after": 107,
+        "time": 18.399,
+        "length": 0.026,
+        "cost": 23.399,
+        "begin_shape_index": 30,
+        "end_shape_index": 34,
+        "travel_mode": "pedestrian",
+        "travel_type": "foot"
+      },
+      {
+        "type": 40,
+        "instruction": "Take the stairs.",
+        "verbal_transition_alert_instruction": "Take the stairs.",
+        "verbal_pre_transition_instruction": "Take the stairs.",
+        "verbal_post_transition_instruction": "Continue for 20 meters.",
+        "bearing_before": 103,
+        "bearing_after": 353,
+        "time": 19.461,
+        "length": 0.023,
+        "cost": 49.461,
+        "begin_shape_index": 34,
+        "end_shape_index": 36,
+        "travel_mode": "pedestrian",
+        "travel_type": "foot"
+      },
+      {
+        "type": 10,
+        "instruction": "Turn right onto EV6.",
+        "verbal_transition_alert_instruction": "Turn right onto EV6.",
+        "verbal_succinct_transition_instruction": "Turn right.",
+        "verbal_pre_transition_instruction": "Turn right onto EV6.",
+        "verbal_post_transition_instruction": "Continue for 60 meters.",
+        "street_names": [
+          "EV6"
+        ],
+        "bearing_before": 80,
+        "bearing_after": 176,
+        "time": 47.692,
+        "length": 0.062,
+        "cost": 52.692,
+        "begin_shape_index": 36,
+        "end_shape_index": 39,
+        "travel_mode": "pedestrian",
+        "travel_type": "foot"
+      },
+      {
+        "type": 24,
+        "instruction": "Keep left at the fork.",
+        "verbal_transition_alert_instruction": "Keep left at the fork.",
+        "verbal_pre_transition_instruction": "Keep left at the fork.",
+        "verbal_post_transition_instruction": "Continue for 700 meters.",
+        "bearing_before": 176,
+        "bearing_after": 145,
+        "time": 618.53,
+        "length": 0.652,
+        "cost": 683.492,
+        "begin_shape_index": 39,
+        "end_shape_index": 64,
+        "travel_mode": "pedestrian",
+        "travel_type": "foot"
+      },
+      {
+        "type": 10,
+        "instruction": "Turn right.",
+        "verbal_transition_alert_instruction": "Turn right.",
+        "verbal_succinct_transition_instruction": "Turn right.",
+        "verbal_pre_transition_instruction": "Turn right.",
+        "verbal_post_transition_instruction": "Continue for 70 meters.",
+        "bearing_before": 161,
+        "bearing_after": 252,
+        "time": 51.107,
+        "length": 0.065,
+        "cost": 51.107,
+        "begin_shape_index": 64,
+        "end_shape_index": 70,
+        "travel_mode": "pedestrian",
+        "travel_type": "foot"
+      },
+      {
+        "type": 15,
+        "instruction": "Turn left onto the walkway.",
+        "verbal_transition_alert_instruction": "Turn left onto the walkway.",
+        "verbal_succinct_transition_instruction": "Turn left. Then, in 10 meters, Turn right onto the walkway.",
+        "verbal_pre_transition_instruction": "Turn left onto the walkway. Then, in 10 meters, Turn right onto the walkway.",
+        "verbal_post_transition_instruction": "Continue for 10 meters.",
+        "bearing_before": 248,
+        "bearing_after": 164,
+        "time": 13.23,
+        "length": 0.012,
+        "cost": 13.23,
+        "begin_shape_index": 70,
+        "end_shape_index": 73,
+        "verbal_multi_cue": true,
+        "travel_mode": "pedestrian",
+        "travel_type": "foot"
+      },
+      {
+        "type": 10,
+        "instruction": "Turn right onto the walkway.",
+        "verbal_transition_alert_instruction": "Turn right onto the walkway.",
+        "verbal_succinct_transition_instruction": "Turn right.",
+        "verbal_pre_transition_instruction": "Turn right onto the walkway.",
+        "verbal_post_transition_instruction": "Continue for 40 meters.",
+        "bearing_before": 162,
+        "bearing_after": 238,
+        "time": 42.9,
+        "length": 0.042,
+        "cost": 49.28,
+        "begin_shape_index": 73,
+        "end_shape_index": 79,
+        "travel_mode": "pedestrian",
+        "travel_type": "foot"
+      },
+      {
+        "type": 16,
+        "instruction": "Bear left onto Avenue Léon Blum.",
+        "verbal_transition_alert_instruction": "Bear left onto Avenue Léon Blum.",
+        "verbal_succinct_transition_instruction": "Bear left.",
+        "verbal_pre_transition_instruction": "Bear left onto Avenue Léon Blum.",
+        "verbal_post_transition_instruction": "Continue for 300 meters.",
+        "street_names": [
+          "Avenue Léon Blum"
+        ],
+        "bearing_before": 202,
+        "bearing_after": 163,
+        "time": 273.461,
+        "length": 0.346,
+        "cost": 278.461,
+        "begin_shape_index": 79,
+        "end_shape_index": 93,
+        "travel_mode": "pedestrian",
+        "travel_type": "foot"
+      },
+      {
+        "type": 15,
+        "instruction": "Turn left onto Cours Louis le Prince-Ringuet.",
+        "verbal_transition_alert_instruction": "Turn left onto Cours Louis le Prince-Ringuet.",
+        "verbal_succinct_transition_instruction": "Turn left. Then Turn right onto Allée Auguste L'Épée.",
+        "verbal_pre_transition_instruction": "Turn left onto Cours Louis le Prince-Ringuet. Then Turn right onto Allée Auguste L'Épée.",
+        "verbal_post_transition_instruction": "Continue for less than 10 meters.",
+        "street_names": [
+          "Cours Louis le Prince-Ringuet"
+        ],
+        "bearing_before": 164,
+        "bearing_after": 74,
+        "time": 6.923,
+        "length": 0.009,
+        "cost": 11.923,
+        "begin_shape_index": 93,
+        "end_shape_index": 94,
+        "verbal_multi_cue": true,
+        "travel_mode": "pedestrian",
+        "travel_type": "foot"
+      },
+      {
+        "type": 10,
+        "instruction": "Turn right onto Allée Auguste L'Épée.",
+        "verbal_transition_alert_instruction": "Turn right onto Allée Auguste L'Épée.",
+        "verbal_succinct_transition_instruction": "Turn right.",
+        "verbal_pre_transition_instruction": "Turn right onto Allée Auguste L'Épée.",
+        "verbal_post_transition_instruction": "Continue for 90 meters.",
+        "street_names": [
+          "Allée Auguste L'Épée"
+        ],
+        "bearing_before": 74,
+        "bearing_after": 165,
+        "time": 75.538,
+        "length": 0.092,
+        "cost": 80.538,
+        "begin_shape_index": 94,
+        "end_shape_index": 97,
+        "travel_mode": "pedestrian",
+        "travel_type": "foot"
+      },
+      {
+        "type": 15,
+        "instruction": "Turn left onto the walkway.",
+        "verbal_transition_alert_instruction": "Turn left onto the walkway.",
+        "verbal_succinct_transition_instruction": "Turn left.",
+        "verbal_pre_transition_instruction": "Turn left onto the walkway.",
+        "verbal_post_transition_instruction": "Continue for 30 meters.",
+        "bearing_before": 165,
+        "bearing_after": 73,
+        "time": 19.473,
+        "length": 0.025,
+        "cost": 24.473,
+        "begin_shape_index": 97,
+        "end_shape_index": 100,
+        "rough": true,
+        "travel_mode": "pedestrian",
+        "travel_type": "foot"
+      },
+      {
+        "type": 4,
+        "instruction": "You have arrived at your destination.",
+        "verbal_transition_alert_instruction": "You will arrive at your destination.",
+        "verbal_pre_transition_instruction": "You have arrived at your destination.",
+        "bearing_before": 74,
+        "time": 0.0,
+        "length": 0.0,
+        "cost": 0.0,
+        "begin_shape_index": 100,
+        "end_shape_index": 100,
+        "travel_mode": "pedestrian",
+        "travel_type": "foot"
+      }
+    ],
+    "source_file": "expansion-route-rose--grand_amphi_outside.json",
+    "profile": {
+      "locations": [
+        {
+          "lat": 47.5054714,
+          "lon": 6.798707,
+          "preferred_layer": 0,
+          "search_filter": {
+            "exclude_tunnel": true,
+            "exclude_steps": true
+          },
+          "node_snap_tolerance": 0
+        },
+        {
+          "lat": 47.4948964,
+          "lon": 6.8038663,
+          "preferred_layer": 0,
+          "search_filter": {
+            "exclude_tunnel": true,
+            "exclude_steps": true
+          },
+          "node_snap_tolerance": 0
+        }
+      ],
+      "costing": "pedestrian",
+      "costing_options": {
+        "pedestrian": {
+          "walking_speed": 4.68
+        }
+      },
+      "units": "kilometers",
+      "language": "en-US"
+    },
+    "collected": "2026-11-29T05:07:42.026168+00:00"
+  }
+]

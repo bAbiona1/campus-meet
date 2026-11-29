@@ -1,0 +1,730 @@
+[
+  {
+    "origin": "library",
+    "destination": "cams_platform",
+    "requested": [
+      [
+        47.4954901,
+        6.8040435
+      ],
+      [
+        47.4958005,
+        6.8039334
+      ]
+    ],
+    "snapped": [
+      [
+        47.49549,
+        6.804044
+      ],
+      [
+        47.495755,
+        6.803953
+      ]
+    ],
+    "snap_gaps_metres": [
+      0.039,
+      5.269
+    ],
+    "geometry": [
+      [
+        47.49549,
+        6.804044
+      ],
+      [
+        47.495544,
+        6.804324
+      ],
+      [
+        47.495806,
+        6.804207
+      ],
+      [
+        47.495767,
+        6.804011
+      ],
+      [
+        47.495755,
+        6.803953
+      ]
+    ],
+    "service_metres": 71.0,
+    "service_seconds": 53.892,
+    "model_seconds": 55.549,
+    "instructions": [
+      "Walk east on the walkway.",
+      "Turn left onto All\u00e9e Lou Blazer.",
+      "Turn left onto Cours Louis le Prince-Ringuet.",
+      "Your destination is on the right."
+    ],
+    "source_file": "access-library--cams_platform.json",
+    "profile": "pedestrian; walking_speed=4.68 km/h; endpoint layer 0, tunnels/steps excluded from endpoint snapping",
+    "collected": "2026-11-28"
+  },
+  {
+    "origin": "library",
+    "destination": "cams2_platform",
+    "requested": [
+      [
+        47.4954901,
+        6.8040435
+      ],
+      [
+        47.4957244,
+        6.8041185
+      ]
+    ],
+    "snapped": [
+      [
+        47.49549,
+        6.804044
+      ],
+      [
+        47.495783,
+        6.804093
+      ]
+    ],
+    "snap_gaps_metres": [
+      0.039,
+      6.792
+    ],
+    "geometry": [
+      [
+        47.49549,
+        6.804044
+      ],
+      [
+        47.495544,
+        6.804324
+      ],
+      [
+        47.495806,
+        6.804207
+      ],
+      [
+        47.495783,
+        6.804093
+      ]
+    ],
+    "service_metres": 60.0,
+    "service_seconds": 46.147,
+    "model_seconds": 47.111,
+    "instructions": [
+      "Walk east on the walkway.",
+      "Turn left onto All\u00e9e Lou Blazer.",
+      "Turn left onto Cours Louis le Prince-Ringuet.",
+      "Your destination is on the left."
+    ],
+    "source_file": "access-library--cams2_platform.json",
+    "profile": "pedestrian; walking_speed=4.68 km/h; endpoint layer 0, tunnels/steps excluded from endpoint snapping",
+    "collected": "2026-11-28"
+  },
+  {
+    "origin": "acr3_platform",
+    "destination": "mont_access",
+    "requested": [
+      [
+        47.5096252,
+        6.8020245
+      ],
+      [
+        47.5104939,
+        6.8013517
+      ]
+    ],
+    "snapped": [
+      [
+        47.509638,
+        6.802062
+      ],
+      [
+        47.510494,
+        6.801352
+      ]
+    ],
+    "snap_gaps_metres": [
+      3.156,
+      0.025
+    ],
+    "geometry": [
+      [
+        47.509638,
+        6.802062
+      ],
+      [
+        47.510115,
+        6.801705
+      ],
+      [
+        47.510069,
+        6.801564
+      ],
+      [
+        47.509973,
+        6.801637
+      ],
+      [
+        47.509957,
+        6.801587
+      ],
+      [
+        47.509942,
+        6.801539
+      ],
+      [
+        47.509767,
+        6.801664
+      ],
+      [
+        47.509744,
+        6.8016
+      ],
+      [
+        47.50985,
+        6.801518
+      ],
+      [
+        47.51002,
+        6.801387
+      ],
+      [
+        47.510247,
+        6.801209
+      ],
+      [
+        47.510329,
+        6.801048
+      ],
+      [
+        47.510386,
+        6.800968
+      ],
+      [
+        47.510403,
+        6.801024
+      ],
+      [
+        47.510494,
+        6.801352
+      ],
+      [
+        47.510494,
+        6.801352
+      ]
+    ],
+    "service_metres": 237.0,
+    "service_seconds": 193.505,
+    "model_seconds": 182.051,
+    "instructions": [
+      "Walk northwest on Acropole.",
+      "Turn right onto the walkway.",
+      "Turn right onto the walkway.",
+      "Turn right onto Avenue Aristide Briand/D 438.",
+      "Turn right onto the walkway.",
+      "You have arrived at your destination."
+    ],
+    "source_file": "access-acr3_platform--mont_access.json",
+    "profile": "pedestrian; walking_speed=4.68 km/h; endpoint layer 0, tunnels/steps excluded from endpoint snapping",
+    "collected": "2026-11-28"
+  },
+  {
+    "origin": "acr6_platform",
+    "destination": "mont_access",
+    "requested": [
+      [
+        47.5097284,
+        6.8018614
+      ],
+      [
+        47.5104939,
+        6.8013517
+      ]
+    ],
+    "snapped": [
+      [
+        47.509718,
+        6.801832
+      ],
+      [
+        47.510494,
+        6.801352
+      ]
+    ],
+    "snap_gaps_metres": [
+      2.493,
+      0.025
+    ],
+    "geometry": [
+      [
+        47.509718,
+        6.801832
+      ],
+      [
+        47.509973,
+        6.801637
+      ],
+      [
+        47.509957,
+        6.801587
+      ],
+      [
+        47.509942,
+        6.801539
+      ],
+      [
+        47.509767,
+        6.801664
+      ],
+      [
+        47.509744,
+        6.8016
+      ],
+      [
+        47.50985,
+        6.801518
+      ],
+      [
+        47.51002,
+        6.801387
+      ],
+      [
+        47.510247,
+        6.801209
+      ],
+      [
+        47.510329,
+        6.801048
+      ],
+      [
+        47.510386,
+        6.800968
+      ],
+      [
+        47.510403,
+        6.801024
+      ],
+      [
+        47.510494,
+        6.801352
+      ],
+      [
+        47.510494,
+        6.801352
+      ]
+    ],
+    "service_metres": 185.0,
+    "service_seconds": 147.383,
+    "model_seconds": 142.605,
+    "instructions": [
+      "Walk northwest on Acropole.",
+      "Turn left onto the walkway.",
+      "Turn right onto the walkway.",
+      "Turn right onto Avenue Aristide Briand/D 438.",
+      "Turn right onto the walkway.",
+      "You have arrived at your destination."
+    ],
+    "source_file": "access-acr6_platform--mont_access.json",
+    "profile": "pedestrian; walking_speed=4.68 km/h; endpoint layer 0, tunnels/steps excluded from endpoint snapping",
+    "collected": "2026-11-28"
+  },
+  {
+    "origin": "mont_access",
+    "destination": "acr3_platform",
+    "requested": [
+      [
+        47.5104939,
+        6.8013517
+      ],
+      [
+        47.5096252,
+        6.8020245
+      ]
+    ],
+    "snapped": [
+      [
+        47.510494,
+        6.801352
+      ],
+      [
+        47.509638,
+        6.802062
+      ]
+    ],
+    "snap_gaps_metres": [
+      0.025,
+      3.156
+    ],
+    "geometry": [
+      [
+        47.510494,
+        6.801352
+      ],
+      [
+        47.510403,
+        6.801024
+      ],
+      [
+        47.510386,
+        6.800968
+      ],
+      [
+        47.510329,
+        6.801048
+      ],
+      [
+        47.510247,
+        6.801209
+      ],
+      [
+        47.51002,
+        6.801387
+      ],
+      [
+        47.50985,
+        6.801518
+      ],
+      [
+        47.509744,
+        6.8016
+      ],
+      [
+        47.509767,
+        6.801664
+      ],
+      [
+        47.509942,
+        6.801539
+      ],
+      [
+        47.509957,
+        6.801587
+      ],
+      [
+        47.509973,
+        6.801637
+      ],
+      [
+        47.510069,
+        6.801564
+      ],
+      [
+        47.510115,
+        6.801705
+      ],
+      [
+        47.509638,
+        6.802062
+      ]
+    ],
+    "service_metres": 237.0,
+    "service_seconds": 177.036,
+    "model_seconds": 182.051,
+    "instructions": [
+      "Walk west on the walkway.",
+      "Turn left onto Avenue Aristide Briand/D 438.",
+      "Turn left onto the walkway.",
+      "Turn left onto the walkway.",
+      "Turn left onto Acropole.",
+      "You have arrived at your destination."
+    ],
+    "source_file": "access-mont_access--acr3_platform.json",
+    "profile": "pedestrian; walking_speed=4.68 km/h; endpoint layer 0, tunnels/steps excluded from endpoint snapping",
+    "collected": "2026-11-28"
+  },
+  {
+    "origin": "mont_access",
+    "destination": "acr6_platform",
+    "requested": [
+      [
+        47.5104939,
+        6.8013517
+      ],
+      [
+        47.5097284,
+        6.8018614
+      ]
+    ],
+    "snapped": [
+      [
+        47.510494,
+        6.801352
+      ],
+      [
+        47.509718,
+        6.801832
+      ]
+    ],
+    "snap_gaps_metres": [
+      0.025,
+      2.493
+    ],
+    "geometry": [
+      [
+        47.510494,
+        6.801352
+      ],
+      [
+        47.510403,
+        6.801024
+      ],
+      [
+        47.510386,
+        6.800968
+      ],
+      [
+        47.510329,
+        6.801048
+      ],
+      [
+        47.510247,
+        6.801209
+      ],
+      [
+        47.51002,
+        6.801387
+      ],
+      [
+        47.50985,
+        6.801518
+      ],
+      [
+        47.509744,
+        6.8016
+      ],
+      [
+        47.509767,
+        6.801664
+      ],
+      [
+        47.509942,
+        6.801539
+      ],
+      [
+        47.509957,
+        6.801587
+      ],
+      [
+        47.509973,
+        6.801637
+      ],
+      [
+        47.509718,
+        6.801832
+      ]
+    ],
+    "service_metres": 185.0,
+    "service_seconds": 139.251,
+    "model_seconds": 142.605,
+    "instructions": [
+      "Walk west on the walkway.",
+      "Turn left onto Avenue Aristide Briand/D 438.",
+      "Turn left onto the walkway.",
+      "Turn left onto the walkway.",
+      "Turn right onto Acropole.",
+      "You have arrived at your destination."
+    ],
+    "source_file": "access-mont_access--acr6_platform.json",
+    "profile": "pedestrian; walking_speed=4.68 km/h; endpoint layer 0, tunnels/steps excluded from endpoint snapping",
+    "collected": "2026-11-28"
+  },
+  {
+    "origin": "belfort_arrival_street",
+    "destination": "belfort_access",
+    "requested": [
+      [
+        47.6333262,
+        6.8543245
+      ],
+      [
+        47.6336322,
+        6.8541688
+      ]
+    ],
+    "snapped": [
+      [
+        47.633326,
+        6.854324
+      ],
+      [
+        47.633632,
+        6.854169
+      ]
+    ],
+    "snap_gaps_metres": [
+      0.044,
+      0.027
+    ],
+    "geometry": [
+      [
+        47.633326,
+        6.854324
+      ],
+      [
+        47.633632,
+        6.854169
+      ],
+      [
+        47.633632,
+        6.854169
+      ]
+    ],
+    "service_metres": 36.0,
+    "service_seconds": 27.7,
+    "model_seconds": 27.656,
+    "instructions": [
+      "Walk north on Avenue Thomas Wilson.",
+      "You have arrived at your destination."
+    ],
+    "source_file": "access-belfort_arrival_street--belfort_access.json",
+    "profile": "pedestrian; walking_speed=4.68 km/h; endpoint layer 0, tunnels/steps excluded from endpoint snapping",
+    "collected": "2026-11-28"
+  },
+  {
+    "origin": "belfort_departure_street",
+    "destination": "belfort_access",
+    "requested": [
+      [
+        47.6338849,
+        6.8540401
+      ],
+      [
+        47.6336322,
+        6.8541688
+      ]
+    ],
+    "snapped": [
+      [
+        47.633885,
+        6.85404
+      ],
+      [
+        47.633632,
+        6.854169
+      ]
+    ],
+    "snap_gaps_metres": [
+      0.013,
+      0.027
+    ],
+    "geometry": [
+      [
+        47.633885,
+        6.85404
+      ],
+      [
+        47.633632,
+        6.854169
+      ]
+    ],
+    "service_metres": 29.0,
+    "service_seconds": 22.877,
+    "model_seconds": 22.882,
+    "instructions": [
+      "Walk south on Avenue Thomas Wilson.",
+      "You have arrived at your destination."
+    ],
+    "source_file": "access-belfort_departure_street--belfort_access.json",
+    "profile": "pedestrian; walking_speed=4.68 km/h; endpoint layer 0, tunnels/steps excluded from endpoint snapping",
+    "collected": "2026-11-28"
+  },
+  {
+    "origin": "belfort_access",
+    "destination": "belfort_arrival_street",
+    "requested": [
+      [
+        47.6336322,
+        6.8541688
+      ],
+      [
+        47.6333262,
+        6.8543245
+      ]
+    ],
+    "snapped": [
+      [
+        47.633632,
+        6.854169
+      ],
+      [
+        47.633326,
+        6.854324
+      ]
+    ],
+    "snap_gaps_metres": [
+      0.027,
+      0.044
+    ],
+    "geometry": [
+      [
+        47.633632,
+        6.854169
+      ],
+      [
+        47.633632,
+        6.854169
+      ],
+      [
+        47.633326,
+        6.854324
+      ]
+    ],
+    "service_metres": 36.0,
+    "service_seconds": 27.7,
+    "model_seconds": 27.656,
+    "instructions": [
+      "Walk south on Avenue Thomas Wilson.",
+      "You have arrived at your destination."
+    ],
+    "source_file": "access-belfort_access--belfort_arrival_street.json",
+    "profile": "pedestrian; walking_speed=4.68 km/h; endpoint layer 0, tunnels/steps excluded from endpoint snapping",
+    "collected": "2026-11-28"
+  },
+  {
+    "origin": "belfort_access",
+    "destination": "belfort_departure_street",
+    "requested": [
+      [
+        47.6336322,
+        6.8541688
+      ],
+      [
+        47.6338849,
+        6.8540401
+      ]
+    ],
+    "snapped": [
+      [
+        47.633632,
+        6.854169
+      ],
+      [
+        47.633885,
+        6.85404
+      ]
+    ],
+    "snap_gaps_metres": [
+      0.027,
+      0.013
+    ],
+    "geometry": [
+      [
+        47.633632,
+        6.854169
+      ],
+      [
+        47.633885,
+        6.85404
+      ]
+    ],
+    "service_metres": 29.0,
+    "service_seconds": 22.877,
+    "model_seconds": 22.882,
+    "instructions": [
+      "Walk north on Avenue Thomas Wilson.",
+      "You have arrived at your destination."
+    ],
+    "source_file": "access-belfort_access--belfort_departure_street.json",
+    "profile": "pedestrian; walking_speed=4.68 km/h; endpoint layer 0, tunnels/steps excluded from endpoint snapping",
+    "collected": "2026-11-28"
+  }
+]

@@ -1,0 +1,2228 @@
+[
+  {
+    "origin": "memo_path",
+    "destination": "osm_12195451404",
+    "requested": [
+      [
+        47.4948308,
+        6.8035462
+      ],
+      [
+        47.4952887,
+        6.8044394
+      ]
+    ],
+    "snapped": [
+      [
+        47.494831,
+        6.803546
+      ],
+      [
+        47.495289,
+        6.804439
+      ]
+    ],
+    "snap_gaps_metres": [
+      0.03,
+      0.04
+    ],
+    "geometry": [
+      [
+        47.494831,
+        6.803546
+      ],
+      [
+        47.495091,
+        6.803446
+      ],
+      [
+        47.495143,
+        6.803688
+      ],
+      [
+        47.495229,
+        6.804151
+      ],
+      [
+        47.495289,
+        6.804439
+      ]
+    ],
+    "service_metres": 108.0,
+    "service_seconds": 84.846,
+    "model_seconds": 82.821,
+    "instructions": [
+      "Walk north on All\u00e9e Auguste L'\u00c9p\u00e9e.",
+      "Turn right onto the walkway.",
+      "You have arrived at your destination."
+    ],
+    "source_file": "walk-memo_path--osm_12195451404.json",
+    "profile": "pedestrian; walking_speed=4.68 km/h",
+    "collected": "2026-11-28"
+  },
+  {
+    "origin": "osm_12195451404",
+    "destination": "memo_path",
+    "requested": [
+      [
+        47.4952887,
+        6.8044394
+      ],
+      [
+        47.4948308,
+        6.8035462
+      ]
+    ],
+    "snapped": [
+      [
+        47.495289,
+        6.804439
+      ],
+      [
+        47.494831,
+        6.803546
+      ]
+    ],
+    "snap_gaps_metres": [
+      0.04,
+      0.03
+    ],
+    "geometry": [
+      [
+        47.495289,
+        6.804439
+      ],
+      [
+        47.495229,
+        6.804151
+      ],
+      [
+        47.495143,
+        6.803688
+      ],
+      [
+        47.495091,
+        6.803446
+      ],
+      [
+        47.494831,
+        6.803546
+      ]
+    ],
+    "service_metres": 108.0,
+    "service_seconds": 81.661,
+    "model_seconds": 82.821,
+    "instructions": [
+      "Walk west on the walkway.",
+      "Turn left onto All\u00e9e Auguste L'\u00c9p\u00e9e.",
+      "You have arrived at your destination."
+    ],
+    "source_file": "walk-osm_12195451404--memo_path.json",
+    "profile": "pedestrian; walking_speed=4.68 km/h",
+    "collected": "2026-11-28"
+  },
+  {
+    "origin": "osm_12195451404",
+    "destination": "osm_12195451411",
+    "requested": [
+      [
+        47.4952887,
+        6.8044394
+      ],
+      [
+        47.4955445,
+        6.8043245
+      ]
+    ],
+    "snapped": [
+      [
+        47.495289,
+        6.804439
+      ],
+      [
+        47.495545,
+        6.804325
+      ]
+    ],
+    "snap_gaps_metres": [
+      0.04,
+      0.07
+    ],
+    "geometry": [
+      [
+        47.495289,
+        6.804439
+      ],
+      [
+        47.495545,
+        6.804325
+      ]
+    ],
+    "service_metres": 30.0,
+    "service_seconds": 23.076,
+    "model_seconds": 22.866,
+    "instructions": [
+      "Walk north on All\u00e9e Lou Blazer.",
+      "You have arrived at your destination."
+    ],
+    "source_file": "walk-osm_12195451404--osm_12195451411.json",
+    "profile": "pedestrian; walking_speed=4.68 km/h",
+    "collected": "2026-11-28"
+  },
+  {
+    "origin": "osm_12195451411",
+    "destination": "osm_12195451404",
+    "requested": [
+      [
+        47.4955445,
+        6.8043245
+      ],
+      [
+        47.4952887,
+        6.8044394
+      ]
+    ],
+    "snapped": [
+      [
+        47.495545,
+        6.804325
+      ],
+      [
+        47.495289,
+        6.804439
+      ]
+    ],
+    "snap_gaps_metres": [
+      0.07,
+      0.04
+    ],
+    "geometry": [
+      [
+        47.495545,
+        6.804325
+      ],
+      [
+        47.495289,
+        6.804439
+      ]
+    ],
+    "service_metres": 30.0,
+    "service_seconds": 23.076,
+    "model_seconds": 22.866,
+    "instructions": [
+      "Walk south on All\u00e9e Lou Blazer.",
+      "You have arrived at your destination."
+    ],
+    "source_file": "walk-osm_12195451411--osm_12195451404.json",
+    "profile": "pedestrian; walking_speed=4.68 km/h",
+    "collected": "2026-11-28"
+  },
+  {
+    "origin": "osm_12195451404",
+    "destination": "c_path",
+    "requested": [
+      [
+        47.4952887,
+        6.8044394
+      ],
+      [
+        47.4950246,
+        6.8045581
+      ]
+    ],
+    "snapped": [
+      [
+        47.495289,
+        6.804439
+      ],
+      [
+        47.495025,
+        6.804558
+      ]
+    ],
+    "snap_gaps_metres": [
+      0.04,
+      0.05
+    ],
+    "geometry": [
+      [
+        47.495289,
+        6.804439
+      ],
+      [
+        47.495025,
+        6.804558
+      ]
+    ],
+    "service_metres": 31.0,
+    "service_seconds": 23.846,
+    "model_seconds": 23.605,
+    "instructions": [
+      "Walk south on All\u00e9e Lou Blazer.",
+      "You have arrived at your destination."
+    ],
+    "source_file": "walk-osm_12195451404--c_path.json",
+    "profile": "pedestrian; walking_speed=4.68 km/h",
+    "collected": "2026-11-28"
+  },
+  {
+    "origin": "c_path",
+    "destination": "osm_12195451404",
+    "requested": [
+      [
+        47.4950246,
+        6.8045581
+      ],
+      [
+        47.4952887,
+        6.8044394
+      ]
+    ],
+    "snapped": [
+      [
+        47.495025,
+        6.804558
+      ],
+      [
+        47.495289,
+        6.804439
+      ]
+    ],
+    "snap_gaps_metres": [
+      0.05,
+      0.04
+    ],
+    "geometry": [
+      [
+        47.495025,
+        6.804558
+      ],
+      [
+        47.495289,
+        6.804439
+      ]
+    ],
+    "service_metres": 31.0,
+    "service_seconds": 23.846,
+    "model_seconds": 23.605,
+    "instructions": [
+      "Walk north on All\u00e9e Lou Blazer.",
+      "You have arrived at your destination."
+    ],
+    "source_file": "walk-c_path--osm_12195451404.json",
+    "profile": "pedestrian; walking_speed=4.68 km/h",
+    "collected": "2026-11-28"
+  },
+  {
+    "origin": "c_path",
+    "destination": "parking_path",
+    "requested": [
+      [
+        47.4950246,
+        6.8045581
+      ],
+      [
+        47.4949845,
+        6.8058684
+      ]
+    ],
+    "snapped": [
+      [
+        47.495025,
+        6.804558
+      ],
+      [
+        47.494984,
+        6.805869
+      ]
+    ],
+    "snap_gaps_metres": [
+      0.05,
+      0.07
+    ],
+    "geometry": [
+      [
+        47.495025,
+        6.804558
+      ],
+      [
+        47.494744,
+        6.804689
+      ],
+      [
+        47.494786,
+        6.804837
+      ],
+      [
+        47.49487,
+        6.805215
+      ],
+      [
+        47.494888,
+        6.805296
+      ],
+      [
+        47.494977,
+        6.805696
+      ],
+      [
+        47.495039,
+        6.805677
+      ],
+      [
+        47.495,
+        6.805763
+      ],
+      [
+        47.494984,
+        6.805868
+      ],
+      [
+        47.494984,
+        6.805869
+      ]
+    ],
+    "service_metres": 136.0,
+    "service_seconds": 101.716,
+    "model_seconds": 104.419,
+    "instructions": [
+      "Walk south on All\u00e9e Lou Blazer.",
+      "Turn left onto All\u00e9e Th\u00e9r\u00e8se Rastit.",
+      "Turn left onto the walkway.",
+      "Turn right.",
+      "You have arrived at your destination."
+    ],
+    "source_file": "walk-c_path--parking_path.json",
+    "profile": "pedestrian; walking_speed=4.68 km/h",
+    "collected": "2026-11-28"
+  },
+  {
+    "origin": "parking_path",
+    "destination": "c_path",
+    "requested": [
+      [
+        47.4949845,
+        6.8058684
+      ],
+      [
+        47.4950246,
+        6.8045581
+      ]
+    ],
+    "snapped": [
+      [
+        47.494984,
+        6.805869
+      ],
+      [
+        47.495025,
+        6.804558
+      ]
+    ],
+    "snap_gaps_metres": [
+      0.07,
+      0.05
+    ],
+    "geometry": [
+      [
+        47.494984,
+        6.805869
+      ],
+      [
+        47.494984,
+        6.805868
+      ],
+      [
+        47.495,
+        6.805763
+      ],
+      [
+        47.495039,
+        6.805677
+      ],
+      [
+        47.494977,
+        6.805696
+      ],
+      [
+        47.494888,
+        6.805296
+      ],
+      [
+        47.49487,
+        6.805215
+      ],
+      [
+        47.495052,
+        6.805113
+      ],
+      [
+        47.495114,
+        6.805129
+      ],
+      [
+        47.495135,
+        6.805113
+      ],
+      [
+        47.495025,
+        6.804558
+      ]
+    ],
+    "service_metres": 136.0,
+    "service_seconds": 106.962,
+    "model_seconds": 104.421,
+    "instructions": [
+      "Walk west.",
+      "Turn left onto the walkway.",
+      "Turn right onto All\u00e9e Th\u00e9r\u00e8se Rastit.",
+      "Turn right onto the walkway.",
+      "Turn left onto the walkway.",
+      "You have arrived at your destination."
+    ],
+    "source_file": "walk-parking_path--c_path.json",
+    "profile": "pedestrian; walking_speed=4.68 km/h",
+    "collected": "2026-11-28"
+  },
+  {
+    "origin": "osm_12195451411",
+    "destination": "library_path",
+    "requested": [
+      [
+        47.4955445,
+        6.8043245
+      ],
+      [
+        47.4954901,
+        6.8040435
+      ]
+    ],
+    "snapped": [
+      [
+        47.495545,
+        6.804325
+      ],
+      [
+        47.49549,
+        6.804044
+      ]
+    ],
+    "snap_gaps_metres": [
+      0.07,
+      0.04
+    ],
+    "geometry": [
+      [
+        47.495545,
+        6.804325
+      ],
+      [
+        47.49549,
+        6.804044
+      ]
+    ],
+    "service_metres": 22.0,
+    "service_seconds": 15.569,
+    "model_seconds": 16.907,
+    "instructions": [
+      "Walk west on the walkway.",
+      "You have arrived at your destination."
+    ],
+    "source_file": "walk-osm_12195451411--library_path.json",
+    "profile": "pedestrian; walking_speed=4.68 km/h",
+    "collected": "2026-11-28"
+  },
+  {
+    "origin": "library_path",
+    "destination": "osm_12195451411",
+    "requested": [
+      [
+        47.4954901,
+        6.8040435
+      ],
+      [
+        47.4955445,
+        6.8043245
+      ]
+    ],
+    "snapped": [
+      [
+        47.49549,
+        6.804044
+      ],
+      [
+        47.495545,
+        6.804325
+      ]
+    ],
+    "snap_gaps_metres": [
+      0.04,
+      0.07
+    ],
+    "geometry": [
+      [
+        47.49549,
+        6.804044
+      ],
+      [
+        47.495545,
+        6.804325
+      ]
+    ],
+    "service_metres": 22.0,
+    "service_seconds": 18.615,
+    "model_seconds": 16.907,
+    "instructions": [
+      "Walk east on the walkway.",
+      "You have arrived at your destination."
+    ],
+    "source_file": "walk-library_path--osm_12195451411.json",
+    "profile": "pedestrian; walking_speed=4.68 km/h",
+    "collected": "2026-11-28"
+  },
+  {
+    "origin": "osm_12195451411",
+    "destination": "restaurant_path",
+    "requested": [
+      [
+        47.4955445,
+        6.8043245
+      ],
+      [
+        47.4957667,
+        6.8040111
+      ]
+    ],
+    "snapped": [
+      [
+        47.495545,
+        6.804325
+      ],
+      [
+        47.495767,
+        6.804011
+      ]
+    ],
+    "snap_gaps_metres": [
+      0.07,
+      0.03
+    ],
+    "geometry": [
+      [
+        47.495545,
+        6.804325
+      ],
+      [
+        47.495806,
+        6.804207
+      ],
+      [
+        47.495767,
+        6.804011
+      ],
+      [
+        47.495767,
+        6.804011
+      ]
+    ],
+    "service_metres": 45.0,
+    "service_seconds": 32.108,
+    "model_seconds": 35.151,
+    "instructions": [
+      "Walk north on All\u00e9e Lou Blazer.",
+      "Turn left onto Cours Louis le Prince-Ringuet.",
+      "You have arrived at your destination."
+    ],
+    "source_file": "walk-osm_12195451411--restaurant_path.json",
+    "profile": "pedestrian; walking_speed=4.68 km/h",
+    "collected": "2026-11-28"
+  },
+  {
+    "origin": "restaurant_path",
+    "destination": "osm_12195451411",
+    "requested": [
+      [
+        47.4957667,
+        6.8040111
+      ],
+      [
+        47.4955445,
+        6.8043245
+      ]
+    ],
+    "snapped": [
+      [
+        47.495767,
+        6.804011
+      ],
+      [
+        47.495545,
+        6.804325
+      ]
+    ],
+    "snap_gaps_metres": [
+      0.03,
+      0.07
+    ],
+    "geometry": [
+      [
+        47.495767,
+        6.804011
+      ],
+      [
+        47.495767,
+        6.804011
+      ],
+      [
+        47.495806,
+        6.804207
+      ],
+      [
+        47.495545,
+        6.804325
+      ]
+    ],
+    "service_metres": 45.0,
+    "service_seconds": 38.39,
+    "model_seconds": 35.151,
+    "instructions": [
+      "Walk east on Cours Louis le Prince-Ringuet.",
+      "Turn right onto All\u00e9e Lou Blazer.",
+      "You have arrived at your destination."
+    ],
+    "source_file": "walk-restaurant_path--osm_12195451411.json",
+    "profile": "pedestrian; walking_speed=4.68 km/h",
+    "collected": "2026-11-28"
+  },
+  {
+    "origin": "library_path",
+    "destination": "bus:CAMS",
+    "requested": [
+      [
+        47.4954901,
+        6.8040435
+      ],
+      [
+        47.495767,
+        6.803876
+      ]
+    ],
+    "snapped": [
+      [
+        47.49549,
+        6.804044
+      ],
+      [
+        47.495742,
+        6.803887
+      ]
+    ],
+    "snap_gaps_metres": [
+      0.04,
+      2.9
+    ],
+    "geometry": [
+      [
+        47.49549,
+        6.804044
+      ],
+      [
+        47.495544,
+        6.804324
+      ],
+      [
+        47.495806,
+        6.804207
+      ],
+      [
+        47.495767,
+        6.804011
+      ],
+      [
+        47.495742,
+        6.803887
+      ]
+    ],
+    "service_metres": 77.0,
+    "service_seconds": 57.607,
+    "model_seconds": 59.522,
+    "instructions": [
+      "Walk east on the walkway.",
+      "Turn left onto All\u00e9e Lou Blazer.",
+      "Turn left onto Cours Louis le Prince-Ringuet.",
+      "You have arrived at your destination."
+    ],
+    "source_file": "walk-library_path--bus_CAMS.json",
+    "profile": "pedestrian; walking_speed=4.68 km/h",
+    "collected": "2026-11-28"
+  },
+  {
+    "origin": "library_path",
+    "destination": "bus:CAMS2",
+    "requested": [
+      [
+        47.4954901,
+        6.8040435
+      ],
+      [
+        47.49569,
+        6.804118
+      ]
+    ],
+    "snapped": [
+      [
+        47.49549,
+        6.804044
+      ],
+      [
+        47.495716,
+        6.804247
+      ]
+    ],
+    "snap_gaps_metres": [
+      0.04,
+      10.11
+    ],
+    "geometry": [
+      [
+        47.49549,
+        6.804044
+      ],
+      [
+        47.495544,
+        6.804324
+      ],
+      [
+        47.495716,
+        6.804247
+      ]
+    ],
+    "service_metres": 42.0,
+    "service_seconds": 32.794,
+    "model_seconds": 32.198,
+    "instructions": [
+      "Walk east on the walkway.",
+      "Turn left onto All\u00e9e Lou Blazer.",
+      "Your destination is on the left."
+    ],
+    "source_file": "walk-library_path--bus_CAMS2.json",
+    "profile": "pedestrian; walking_speed=4.68 km/h",
+    "collected": "2026-11-28"
+  },
+  {
+    "origin": "c_path",
+    "destination": "bus:CAMS",
+    "requested": [
+      [
+        47.4950246,
+        6.8045581
+      ],
+      [
+        47.495767,
+        6.803876
+      ]
+    ],
+    "snapped": [
+      [
+        47.495025,
+        6.804558
+      ],
+      [
+        47.495742,
+        6.803887
+      ]
+    ],
+    "snap_gaps_metres": [
+      0.05,
+      2.9
+    ],
+    "geometry": [
+      [
+        47.495025,
+        6.804558
+      ],
+      [
+        47.495289,
+        6.804439
+      ],
+      [
+        47.495544,
+        6.804324
+      ],
+      [
+        47.495806,
+        6.804207
+      ],
+      [
+        47.495767,
+        6.804011
+      ],
+      [
+        47.495742,
+        6.803887
+      ]
+    ],
+    "service_metres": 116.0,
+    "service_seconds": 85.915,
+    "model_seconds": 89.101,
+    "instructions": [
+      "Walk north on All\u00e9e Lou Blazer.",
+      "Turn left onto Cours Louis le Prince-Ringuet.",
+      "You have arrived at your destination."
+    ],
+    "source_file": "walk-c_path--bus_CAMS.json",
+    "profile": "pedestrian; walking_speed=4.68 km/h",
+    "collected": "2026-11-28"
+  },
+  {
+    "origin": "c_path",
+    "destination": "bus:CAMS2",
+    "requested": [
+      [
+        47.4950246,
+        6.8045581
+      ],
+      [
+        47.49569,
+        6.804118
+      ]
+    ],
+    "snapped": [
+      [
+        47.495025,
+        6.804558
+      ],
+      [
+        47.495716,
+        6.804247
+      ]
+    ],
+    "snap_gaps_metres": [
+      0.05,
+      10.11
+    ],
+    "geometry": [
+      [
+        47.495025,
+        6.804558
+      ],
+      [
+        47.495289,
+        6.804439
+      ],
+      [
+        47.495544,
+        6.804324
+      ],
+      [
+        47.495716,
+        6.804247
+      ]
+    ],
+    "service_metres": 81.0,
+    "service_seconds": 61.101,
+    "model_seconds": 61.777,
+    "instructions": [
+      "Walk north on All\u00e9e Lou Blazer.",
+      "Your destination is on the left."
+    ],
+    "source_file": "walk-c_path--bus_CAMS2.json",
+    "profile": "pedestrian; walking_speed=4.68 km/h",
+    "collected": "2026-11-28"
+  },
+  {
+    "origin": "restaurant_path",
+    "destination": "bus:CAMS",
+    "requested": [
+      [
+        47.4957667,
+        6.8040111
+      ],
+      [
+        47.495767,
+        6.803876
+      ]
+    ],
+    "snapped": [
+      [
+        47.495767,
+        6.804011
+      ],
+      [
+        47.495742,
+        6.803887
+      ]
+    ],
+    "snap_gaps_metres": [
+      0.03,
+      2.9
+    ],
+    "geometry": [
+      [
+        47.495767,
+        6.804011
+      ],
+      [
+        47.495742,
+        6.803887
+      ]
+    ],
+    "service_metres": 9.0,
+    "service_seconds": 6.884,
+    "model_seconds": 7.478,
+    "instructions": [
+      "Walk west on Cours Louis le Prince-Ringuet.",
+      "You have arrived at your destination."
+    ],
+    "source_file": "walk-restaurant_path--bus_CAMS.json",
+    "profile": "pedestrian; walking_speed=4.68 km/h",
+    "collected": "2026-11-28"
+  },
+  {
+    "origin": "restaurant_path",
+    "destination": "bus:CAMS2",
+    "requested": [
+      [
+        47.4957667,
+        6.8040111
+      ],
+      [
+        47.49569,
+        6.804118
+      ]
+    ],
+    "snapped": [
+      [
+        47.495767,
+        6.804011
+      ],
+      [
+        47.495716,
+        6.804247
+      ]
+    ],
+    "snap_gaps_metres": [
+      0.03,
+      10.11
+    ],
+    "geometry": [
+      [
+        47.495767,
+        6.804011
+      ],
+      [
+        47.495767,
+        6.804011
+      ],
+      [
+        47.495806,
+        6.804207
+      ],
+      [
+        47.495716,
+        6.804247
+      ]
+    ],
+    "service_metres": 25.0,
+    "service_seconds": 21.436,
+    "model_seconds": 19.846,
+    "instructions": [
+      "Walk east on Cours Louis le Prince-Ringuet.",
+      "Turn right onto All\u00e9e Lou Blazer.",
+      "Your destination is on the right."
+    ],
+    "source_file": "walk-restaurant_path--bus_CAMS2.json",
+    "profile": "pedestrian; walking_speed=4.68 km/h",
+    "collected": "2026-11-28"
+  },
+  {
+    "origin": "restaurant_building",
+    "destination": "bus:CAMS",
+    "requested": [
+      [
+        47.496186,
+        6.803799529411765
+      ],
+      [
+        47.495767,
+        6.803876
+      ]
+    ],
+    "snapped": [
+      [
+        47.49623,
+        6.804033
+      ],
+      [
+        47.495742,
+        6.803887
+      ]
+    ],
+    "snap_gaps_metres": [
+      18.21,
+      2.9
+    ],
+    "geometry": [
+      [
+        47.49623,
+        6.804033
+      ],
+      [
+        47.495806,
+        6.804207
+      ],
+      [
+        47.495767,
+        6.804011
+      ],
+      [
+        47.495742,
+        6.803887
+      ]
+    ],
+    "service_metres": 74.0,
+    "service_seconds": 62.959,
+    "model_seconds": 56.921,
+    "instructions": [
+      "Walk south.",
+      "Turn right onto Cours Louis le Prince-Ringuet.",
+      "You have arrived at your destination."
+    ],
+    "source_file": "walk-restaurant_building--bus_CAMS.json",
+    "profile": "pedestrian; walking_speed=4.68 km/h",
+    "collected": "2026-11-28"
+  },
+  {
+    "origin": "restaurant_building",
+    "destination": "bus:CAMS2",
+    "requested": [
+      [
+        47.496186,
+        6.803799529411765
+      ],
+      [
+        47.49569,
+        6.804118
+      ]
+    ],
+    "snapped": [
+      [
+        47.49623,
+        6.804033
+      ],
+      [
+        47.495716,
+        6.804247
+      ]
+    ],
+    "snap_gaps_metres": [
+      18.21,
+      10.11
+    ],
+    "geometry": [
+      [
+        47.49623,
+        6.804033
+      ],
+      [
+        47.495806,
+        6.804207
+      ],
+      [
+        47.495716,
+        6.804247
+      ]
+    ],
+    "service_metres": 58.0,
+    "service_seconds": 53.629,
+    "model_seconds": 45.673,
+    "instructions": [
+      "Walk south on All\u00e9e Lou Blazer.",
+      "Your destination is on the right."
+    ],
+    "source_file": "walk-restaurant_building--bus_CAMS2.json",
+    "profile": "pedestrian; walking_speed=4.68 km/h",
+    "collected": "2026-11-28"
+  },
+  {
+    "origin": "bus:CAMS",
+    "destination": "restaurant_building",
+    "requested": [
+      [
+        47.495767,
+        6.803876
+      ],
+      [
+        47.496186,
+        6.803799529411765
+      ]
+    ],
+    "snapped": [
+      [
+        47.495742,
+        6.803887
+      ],
+      [
+        47.49623,
+        6.804033
+      ]
+    ],
+    "snap_gaps_metres": [
+      2.9,
+      18.21
+    ],
+    "geometry": [
+      [
+        47.495742,
+        6.803887
+      ],
+      [
+        47.495767,
+        6.804011
+      ],
+      [
+        47.495806,
+        6.804207
+      ],
+      [
+        47.49623,
+        6.804033
+      ]
+    ],
+    "service_metres": 74.0,
+    "service_seconds": 55.888,
+    "model_seconds": 56.921,
+    "instructions": [
+      "Walk east on Cours Louis le Prince-Ringuet.",
+      "Turn left.",
+      "Your destination is on the left."
+    ],
+    "source_file": "walk-bus_CAMS--restaurant_building.json",
+    "profile": "pedestrian; walking_speed=4.68 km/h",
+    "collected": "2026-11-28"
+  },
+  {
+    "origin": "bus:CAMS2",
+    "destination": "restaurant_building",
+    "requested": [
+      [
+        47.49569,
+        6.804118
+      ],
+      [
+        47.496186,
+        6.803799529411765
+      ]
+    ],
+    "snapped": [
+      [
+        47.495716,
+        6.804247
+      ],
+      [
+        47.49623,
+        6.804033
+      ]
+    ],
+    "snap_gaps_metres": [
+      10.11,
+      18.21
+    ],
+    "geometry": [
+      [
+        47.495716,
+        6.804247
+      ],
+      [
+        47.495806,
+        6.804207
+      ],
+      [
+        47.49623,
+        6.804033
+      ]
+    ],
+    "service_metres": 58.0,
+    "service_seconds": 41.703,
+    "model_seconds": 45.673,
+    "instructions": [
+      "Walk north on All\u00e9e Lou Blazer.",
+      "Your destination is on the left."
+    ],
+    "source_file": "walk-bus_CAMS2--restaurant_building.json",
+    "profile": "pedestrian; walking_speed=4.68 km/h",
+    "collected": "2026-11-28"
+  },
+  {
+    "origin": "bus:ACR3",
+    "destination": "train:StopPoint:OCETrain TER-87184523",
+    "requested": [
+      [
+        47.5094255421651,
+        6.801937093254105
+      ],
+      [
+        47.51055,
+        6.801336
+      ]
+    ],
+    "snapped": [
+      [
+        47.5094,
+        6.801866
+      ],
+      [
+        47.510494,
+        6.801352
+      ]
+    ],
+    "snap_gaps_metres": [
+      6.05,
+      6.34
+    ],
+    "geometry": [
+      [
+        47.5094,
+        6.801866
+      ],
+      [
+        47.509723,
+        6.801616
+      ],
+      [
+        47.509744,
+        6.8016
+      ],
+      [
+        47.50985,
+        6.801518
+      ],
+      [
+        47.51002,
+        6.801387
+      ],
+      [
+        47.510247,
+        6.801209
+      ],
+      [
+        47.510329,
+        6.801048
+      ],
+      [
+        47.510386,
+        6.800968
+      ],
+      [
+        47.510403,
+        6.801024
+      ],
+      [
+        47.510494,
+        6.801352
+      ],
+      [
+        47.510494,
+        6.801352
+      ]
+    ],
+    "service_metres": 162.0,
+    "service_seconds": 133.657,
+    "model_seconds": 124.191,
+    "instructions": [
+      "Walk northwest on Avenue Aristide Briand/D 438.",
+      "Turn right onto the walkway.",
+      "Your destination is on the left."
+    ],
+    "source_file": "walk-bus_ACR3--train_StopPoint_OCETrain_TER-87184523.json",
+    "profile": "pedestrian; walking_speed=4.68 km/h",
+    "collected": "2026-11-28"
+  },
+  {
+    "origin": "bus:ACR3",
+    "destination": "montbeliard_platform_access",
+    "requested": [
+      [
+        47.5094255421651,
+        6.801937093254105
+      ],
+      [
+        47.5113947,
+        6.8008891
+      ]
+    ],
+    "snapped": [
+      [
+        47.5094,
+        6.801866
+      ],
+      [
+        47.511395,
+        6.800889
+      ]
+    ],
+    "snap_gaps_metres": [
+      6.05,
+      0.03
+    ],
+    "geometry": [
+      [
+        47.5094,
+        6.801866
+      ],
+      [
+        47.509282,
+        6.801958
+      ],
+      [
+        47.509242,
+        6.802016
+      ],
+      [
+        47.5092,
+        6.802092
+      ],
+      [
+        47.509185,
+        6.802154
+      ],
+      [
+        47.509174,
+        6.802293
+      ],
+      [
+        47.509223,
+        6.802359
+      ],
+      [
+        47.50926,
+        6.802399
+      ],
+      [
+        47.509322,
+        6.802439
+      ],
+      [
+        47.509334,
+        6.802454
+      ],
+      [
+        47.509421,
+        6.802695
+      ],
+      [
+        47.509437,
+        6.802747
+      ],
+      [
+        47.509461,
+        6.802827
+      ],
+      [
+        47.50951,
+        6.80281
+      ],
+      [
+        47.509554,
+        6.802804
+      ],
+      [
+        47.509597,
+        6.802808
+      ],
+      [
+        47.509615,
+        6.802729
+      ],
+      [
+        47.509634,
+        6.802667
+      ],
+      [
+        47.509681,
+        6.802605
+      ],
+      [
+        47.509841,
+        6.802437
+      ],
+      [
+        47.509899,
+        6.802377
+      ],
+      [
+        47.509958,
+        6.802327
+      ],
+      [
+        47.509996,
+        6.8023
+      ],
+      [
+        47.510037,
+        6.80228
+      ],
+      [
+        47.510076,
+        6.802263
+      ],
+      [
+        47.510214,
+        6.80223
+      ],
+      [
+        47.51038,
+        6.8022
+      ],
+      [
+        47.510509,
+        6.802208
+      ],
+      [
+        47.510813,
+        6.802213
+      ],
+      [
+        47.510868,
+        6.802197
+      ],
+      [
+        47.511085,
+        6.802046
+      ],
+      [
+        47.511263,
+        6.801922
+      ],
+      [
+        47.511468,
+        6.801771
+      ],
+      [
+        47.511622,
+        6.801662
+      ],
+      [
+        47.511605,
+        6.801612
+      ],
+      [
+        47.511534,
+        6.801664
+      ],
+      [
+        47.511526,
+        6.801641
+      ],
+      [
+        47.51162,
+        6.801572
+      ],
+      [
+        47.511486,
+        6.801166
+      ],
+      [
+        47.511461,
+        6.801089
+      ],
+      [
+        47.51144,
+        6.801027
+      ],
+      [
+        47.511405,
+        6.800919
+      ],
+      [
+        47.511395,
+        6.800889
+      ]
+    ],
+    "service_metres": 447.0,
+    "service_seconds": 364.497,
+    "model_seconds": 343.949,
+    "instructions": [
+      "Walk southeast on Avenue Aristide Briand/D 438.",
+      "Turn left onto Avenue du Mar\u00e9chal Joffre.",
+      "Turn left onto Rue des Grands Jardins.",
+      "Continue on the walkway.",
+      "Continue on Chemin des \u00c9coliers.",
+      "Turn left onto the walkway.",
+      "Take the stairs.",
+      "Turn left onto the walkway.",
+      "You have arrived at your destination."
+    ],
+    "source_file": "walk-bus_ACR3--montbeliard_platform_access.json",
+    "profile": "pedestrian; walking_speed=4.68 km/h",
+    "collected": "2026-11-28"
+  },
+  {
+    "origin": "bus:ACR6",
+    "destination": "train:StopPoint:OCETrain TER-87184523",
+    "requested": [
+      [
+        47.50959305384535,
+        6.801805029430388
+      ],
+      [
+        47.51055,
+        6.801336
+      ]
+    ],
+    "snapped": [
+      [
+        47.509569,
+        6.801736
+      ],
+      [
+        47.510494,
+        6.801352
+      ]
+    ],
+    "snap_gaps_metres": [
+      5.83,
+      6.34
+    ],
+    "geometry": [
+      [
+        47.509569,
+        6.801736
+      ],
+      [
+        47.509723,
+        6.801616
+      ],
+      [
+        47.509744,
+        6.8016
+      ],
+      [
+        47.50985,
+        6.801518
+      ],
+      [
+        47.51002,
+        6.801387
+      ],
+      [
+        47.510247,
+        6.801209
+      ],
+      [
+        47.510329,
+        6.801048
+      ],
+      [
+        47.510386,
+        6.800968
+      ],
+      [
+        47.510403,
+        6.801024
+      ],
+      [
+        47.510494,
+        6.801352
+      ],
+      [
+        47.510494,
+        6.801352
+      ]
+    ],
+    "service_metres": 141.0,
+    "service_seconds": 114.156,
+    "model_seconds": 107.901,
+    "instructions": [
+      "Walk northwest on Avenue Aristide Briand/D 438.",
+      "Turn right onto the walkway.",
+      "Your destination is on the left."
+    ],
+    "source_file": "walk-bus_ACR6--train_StopPoint_OCETrain_TER-87184523.json",
+    "profile": "pedestrian; walking_speed=4.68 km/h",
+    "collected": "2026-11-28"
+  },
+  {
+    "origin": "bus:ACR6",
+    "destination": "montbeliard_platform_access",
+    "requested": [
+      [
+        47.50959305384535,
+        6.801805029430388
+      ],
+      [
+        47.5113947,
+        6.8008891
+      ]
+    ],
+    "snapped": [
+      [
+        47.509569,
+        6.801736
+      ],
+      [
+        47.511395,
+        6.800889
+      ]
+    ],
+    "snap_gaps_metres": [
+      5.83,
+      0.03
+    ],
+    "geometry": [
+      [
+        47.509569,
+        6.801736
+      ],
+      [
+        47.509282,
+        6.801958
+      ],
+      [
+        47.509242,
+        6.802016
+      ],
+      [
+        47.5092,
+        6.802092
+      ],
+      [
+        47.509185,
+        6.802154
+      ],
+      [
+        47.509174,
+        6.802293
+      ],
+      [
+        47.509223,
+        6.802359
+      ],
+      [
+        47.50926,
+        6.802399
+      ],
+      [
+        47.509322,
+        6.802439
+      ],
+      [
+        47.509334,
+        6.802454
+      ],
+      [
+        47.509421,
+        6.802695
+      ],
+      [
+        47.509437,
+        6.802747
+      ],
+      [
+        47.509461,
+        6.802827
+      ],
+      [
+        47.50951,
+        6.80281
+      ],
+      [
+        47.509554,
+        6.802804
+      ],
+      [
+        47.509597,
+        6.802808
+      ],
+      [
+        47.509615,
+        6.802729
+      ],
+      [
+        47.509634,
+        6.802667
+      ],
+      [
+        47.509681,
+        6.802605
+      ],
+      [
+        47.509841,
+        6.802437
+      ],
+      [
+        47.509899,
+        6.802377
+      ],
+      [
+        47.509958,
+        6.802327
+      ],
+      [
+        47.509996,
+        6.8023
+      ],
+      [
+        47.510037,
+        6.80228
+      ],
+      [
+        47.510076,
+        6.802263
+      ],
+      [
+        47.510214,
+        6.80223
+      ],
+      [
+        47.51038,
+        6.8022
+      ],
+      [
+        47.510509,
+        6.802208
+      ],
+      [
+        47.510813,
+        6.802213
+      ],
+      [
+        47.510868,
+        6.802197
+      ],
+      [
+        47.511085,
+        6.802046
+      ],
+      [
+        47.511263,
+        6.801922
+      ],
+      [
+        47.511468,
+        6.801771
+      ],
+      [
+        47.511622,
+        6.801662
+      ],
+      [
+        47.511605,
+        6.801612
+      ],
+      [
+        47.511534,
+        6.801664
+      ],
+      [
+        47.511526,
+        6.801641
+      ],
+      [
+        47.51162,
+        6.801572
+      ],
+      [
+        47.511486,
+        6.801166
+      ],
+      [
+        47.511461,
+        6.801089
+      ],
+      [
+        47.51144,
+        6.801027
+      ],
+      [
+        47.511405,
+        6.800919
+      ],
+      [
+        47.511395,
+        6.800889
+      ]
+    ],
+    "service_metres": 468.0,
+    "service_seconds": 379.448,
+    "model_seconds": 360.24,
+    "instructions": [
+      "Walk southeast on Avenue Aristide Briand/D 438.",
+      "Turn left onto Avenue du Mar\u00e9chal Joffre.",
+      "Turn left onto Rue des Grands Jardins.",
+      "Continue on the walkway.",
+      "Continue on Chemin des \u00c9coliers.",
+      "Turn left onto the walkway.",
+      "Take the stairs.",
+      "Turn left onto the walkway.",
+      "You have arrived at your destination."
+    ],
+    "source_file": "walk-bus_ACR6--montbeliard_platform_access.json",
+    "profile": "pedestrian; walking_speed=4.68 km/h",
+    "collected": "2026-11-28"
+  },
+  {
+    "origin": "train:StopPoint:OCETrain TER-87184523",
+    "destination": "bus:ACR3",
+    "requested": [
+      [
+        47.51055,
+        6.801336
+      ],
+      [
+        47.5094255421651,
+        6.801937093254105
+      ]
+    ],
+    "snapped": [
+      [
+        47.510494,
+        6.801352
+      ],
+      [
+        47.5094,
+        6.801866
+      ]
+    ],
+    "snap_gaps_metres": [
+      6.34,
+      6.05
+    ],
+    "geometry": [
+      [
+        47.510494,
+        6.801352
+      ],
+      [
+        47.510403,
+        6.801024
+      ],
+      [
+        47.510386,
+        6.800968
+      ],
+      [
+        47.510329,
+        6.801048
+      ],
+      [
+        47.510247,
+        6.801209
+      ],
+      [
+        47.51002,
+        6.801387
+      ],
+      [
+        47.50985,
+        6.801518
+      ],
+      [
+        47.509744,
+        6.8016
+      ],
+      [
+        47.509723,
+        6.801616
+      ],
+      [
+        47.5094,
+        6.801866
+      ]
+    ],
+    "service_metres": 162.0,
+    "service_seconds": 120.565,
+    "model_seconds": 124.191,
+    "instructions": [
+      "Walk west on the walkway.",
+      "Turn left onto Avenue Aristide Briand/D 438.",
+      "Your destination is on the left."
+    ],
+    "source_file": "walk-train_StopPoint_OCETrain_TER-87184523--bus_ACR3.json",
+    "profile": "pedestrian; walking_speed=4.68 km/h",
+    "collected": "2026-11-28"
+  },
+  {
+    "origin": "train:StopPoint:OCETrain TER-87184523",
+    "destination": "bus:ACR6",
+    "requested": [
+      [
+        47.51055,
+        6.801336
+      ],
+      [
+        47.50959305384535,
+        6.801805029430388
+      ]
+    ],
+    "snapped": [
+      [
+        47.510494,
+        6.801352
+      ],
+      [
+        47.509569,
+        6.801736
+      ]
+    ],
+    "snap_gaps_metres": [
+      6.34,
+      5.83
+    ],
+    "geometry": [
+      [
+        47.510494,
+        6.801352
+      ],
+      [
+        47.510403,
+        6.801024
+      ],
+      [
+        47.510386,
+        6.800968
+      ],
+      [
+        47.510329,
+        6.801048
+      ],
+      [
+        47.510247,
+        6.801209
+      ],
+      [
+        47.51002,
+        6.801387
+      ],
+      [
+        47.50985,
+        6.801518
+      ],
+      [
+        47.509744,
+        6.8016
+      ],
+      [
+        47.509723,
+        6.801616
+      ],
+      [
+        47.509569,
+        6.801736
+      ]
+    ],
+    "service_metres": 141.0,
+    "service_seconds": 105.614,
+    "model_seconds": 107.901,
+    "instructions": [
+      "Walk west on the walkway.",
+      "Turn left onto Avenue Aristide Briand/D 438.",
+      "Your destination is on the left."
+    ],
+    "source_file": "walk-train_StopPoint_OCETrain_TER-87184523--bus_ACR6.json",
+    "profile": "pedestrian; walking_speed=4.68 km/h",
+    "collected": "2026-11-28"
+  },
+  {
+    "origin": "bus:GDBE",
+    "destination": "train:StopPoint:OCETrain TER-87184002",
+    "requested": [
+      [
+        47.633481417480205,
+        6.853972573165934
+      ],
+      [
+        47.633278,
+        6.854053
+      ]
+    ],
+    "snapped": [
+      [
+        47.633419,
+        6.853725
+      ],
+      [
+        47.633221,
+        6.853819
+      ]
+    ],
+    "snap_gaps_metres": [
+      19.81,
+      18.64
+    ],
+    "geometry": [
+      [
+        47.633419,
+        6.853725
+      ],
+      [
+        47.633267,
+        6.853794
+      ],
+      [
+        47.633221,
+        6.853819
+      ]
+    ],
+    "service_metres": 23.0,
+    "service_seconds": 18.083,
+    "model_seconds": 17.786,
+    "instructions": [
+      "Take the stairs.",
+      "Take the elevator.",
+      "Your destination is on the left."
+    ],
+    "source_file": "walk-bus_GDBE--train_StopPoint_OCETrain_TER-87184002.json",
+    "profile": "pedestrian; walking_speed=4.68 km/h",
+    "collected": "2026-11-28"
+  },
+  {
+    "origin": "train:StopPoint:OCETrain TER-87184002",
+    "destination": "bus:GDBE",
+    "requested": [
+      [
+        47.633278,
+        6.854053
+      ],
+      [
+        47.633481417480205,
+        6.853972573165934
+      ]
+    ],
+    "snapped": [
+      [
+        47.633221,
+        6.853819
+      ],
+      [
+        47.633419,
+        6.853725
+      ]
+    ],
+    "snap_gaps_metres": [
+      18.64,
+      19.81
+    ],
+    "geometry": [
+      [
+        47.633221,
+        6.853819
+      ],
+      [
+        47.633267,
+        6.853794
+      ],
+      [
+        47.633419,
+        6.853725
+      ]
+    ],
+    "service_metres": 23.0,
+    "service_seconds": 18.083,
+    "model_seconds": 17.786,
+    "instructions": [
+      "Take the stairs.",
+      "Take the elevator.",
+      "You have arrived at your destination."
+    ],
+    "source_file": "walk-train_StopPoint_OCETrain_TER-87184002--bus_GDBE.json",
+    "profile": "pedestrian; walking_speed=4.68 km/h",
+    "collected": "2026-11-28"
+  },
+  {
+    "origin": "bus:GDBE",
+    "destination": "belfort_entrance",
+    "requested": [
+      [
+        47.633481417480205,
+        6.853972573165934
+      ],
+      [
+        47.6335584,
+        6.8539047
+      ]
+    ],
+    "snapped": [
+      [
+        47.633419,
+        6.853725
+      ],
+      [
+        47.633419,
+        6.853725
+      ]
+    ],
+    "snap_gaps_metres": [
+      19.81,
+      20.53
+    ],
+    "geometry": [
+      [
+        47.633419,
+        6.853725
+      ],
+      [
+        47.633419,
+        6.853725
+      ]
+    ],
+    "service_metres": 0.0,
+    "service_seconds": 0.0,
+    "model_seconds": 0.0,
+    "instructions": [
+      "Take the elevator.",
+      "You have arrived at your destination."
+    ],
+    "source_file": "walk-bus_GDBE--belfort_entrance.json",
+    "profile": "pedestrian; walking_speed=4.68 km/h",
+    "collected": "2026-11-28"
+  },
+  {
+    "origin": "belfort_entrance",
+    "destination": "bus:GDBE",
+    "requested": [
+      [
+        47.6335584,
+        6.8539047
+      ],
+      [
+        47.633481417480205,
+        6.853972573165934
+      ]
+    ],
+    "snapped": [
+      [
+        47.633419,
+        6.853725
+      ],
+      [
+        47.633419,
+        6.853725
+      ]
+    ],
+    "snap_gaps_metres": [
+      20.53,
+      19.81
+    ],
+    "geometry": [
+      [
+        47.633419,
+        6.853725
+      ],
+      [
+        47.633419,
+        6.853725
+      ]
+    ],
+    "service_metres": 0.0,
+    "service_seconds": 0.0,
+    "model_seconds": 0.0,
+    "instructions": [
+      "Take the elevator.",
+      "You have arrived at your destination."
+    ],
+    "source_file": "walk-belfort_entrance--bus_GDBE.json",
+    "profile": "pedestrian; walking_speed=4.68 km/h",
+    "collected": "2026-11-28"
+  }
+]

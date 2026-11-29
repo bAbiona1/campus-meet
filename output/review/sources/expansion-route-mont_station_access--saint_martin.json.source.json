@@ -1,0 +1,5 @@
+{
+  "url": "https://valhalla1.openstreetmap.de/route?json=%7B%22locations%22%3A%20%5B%7B%22lat%22%3A%2047.5104939%2C%20%22lon%22%3A%206.8013517%2C%20%22preferred_layer%22%3A%200%2C%20%22search_filter%22%3A%20%7B%22exclude_tunnel%22%3A%20true%2C%20%22exclude_steps%22%3A%20true%7D%2C%20%22node_snap_tolerance%22%3A%200%7D%2C%20%7B%22lat%22%3A%2047.5101624%2C%20%22lon%22%3A%206.7979425%2C%20%22preferred_layer%22%3A%200%2C%20%22search_filter%22%3A%20%7B%22exclude_tunnel%22%3A%20true%2C%20%22exclude_steps%22%3A%20true%7D%2C%20%22node_snap_tolerance%22%3A%200%7D%5D%2C%20%22costing%22%3A%20%22pedestrian%22%2C%20%22costing_options%22%3A%20%7B%22pedestrian%22%3A%20%7B%22walking_speed%22%3A%204.68%7D%7D%2C%20%22units%22%3A%20%22kilometers%22%2C%20%22language%22%3A%20%22en-US%22%7D",
+  "collected": "2026-11-29T04:50:10.642887+00:00",
+  "sha256": "0d67dfcf332cb44ad23c1d634faf0eb9b4a4e1afa42a3f6f3650e3a8fbaf585b"
+}
