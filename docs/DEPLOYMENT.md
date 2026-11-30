@@ -70,7 +70,7 @@ Local startup remains `py -3 -B server.py` with SQLite. To run locally against a
 
 ## Remaining manual steps
 
-- Authenticate to Supabase and Vercel in their official browser/CLI flows; verify the existing `campus-meet` Supabase project's actual status and schema.
-- Inspect the Vercel account first; link the existing `campus-meet` project or create it once if absent. Configure Preview-only server variables.
+- Project discovery is complete: the intended Supabase `campus-meet` project was opened and its schema inspected read-only; the Vercel CLI is authenticated as `babiona1`, and the one `campus-meet` project is linked to `bAbiona1/campus-meet` with `main` as the production branch. No Vercel deployment exists yet. The Supabase project is for Preview only.
+- Copy `.env.example` to ignored `.env` and set `CAMPUS_MEET_STORAGE=postgres` plus the Supabase Direct/Session pooler URI on port `5432` for the one-off migration/import. Keep the separate Transaction pooler URI on port `6543` only in Vercel's **Preview** environment variables. Do not send either URI in chat.
 - Run schema migration and backup import against that isolated database.
 - Deploy the Vercel preview and complete the HTTPS/browser persistence checks above.
