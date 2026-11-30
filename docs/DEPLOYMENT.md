@@ -74,7 +74,8 @@ Local startup remains `py -3 -B server.py` with SQLite. To run locally against a
 
 ## Remaining manual steps
 
-- Project discovery is complete: the intended Supabase `campus-meet` project was opened and its schema inspected read-only; the Vercel CLI is authenticated as `babiona1`, and the one `campus-meet` project is linked to `bAbiona1/campus-meet` with `main` as the production branch. No Vercel deployment exists yet. The Supabase project is for Preview only.
-- Set up `%LOCALAPPDATA%\CampusMeet\.env` (outside this OneDrive workspace) with `CAMPUS_MEET_STORAGE=postgres` and the Supabase Direct/Session pooler URI on port `5432` for the one-off migration/import. Keep the separate Transaction pooler URI on port `6543` only in Vercel's **Preview** environment variables. Do not send either URI in chat.
-- Run schema migration and backup import against that isolated database.
-- Deploy the Vercel preview and complete the HTTPS/browser persistence checks above.
+- Project discovery is complete: Supabase `campus-meet` was inspected read-only, and Vercel `campus-meet` is linked to `bAbiona1/campus-meet` with `main` as its production branch. The Supabase database is intended for Preview data only.
+- The local Session-pooler URI passed format/project-reference checks and DNS resolution, but TCP connections to both ports `5432` and `6543` timed out from this machine. No database connection, schema query, migration or import succeeded. Use a network that permits the required Supabase database egress before continuing; do not switch connection types without verifying the tool requirements.
+- Vercel currently lists two failed (`ERROR`) deployments for `deployment/vercel-supabase`; one is labeled `target=production`, though neither is ready. Confirm Vercel's Preview-only deployment/environment settings before triggering any further deployment. No working Preview URL exists.
+- Add `CAMPUS_MEET_STORAGE=postgres` and the Transaction-pooler `DATABASE_URL` (port `6543`) to Vercel **Preview only**. Never configure Production or share the URI in chat. `.env.local` and `.vercel` are excluded from Git.
+- After the database connection works and deployment targeting is confirmed, run the prepared migration, dry-run/import from the verified backup, then deploy and complete the HTTPS/browser persistence checks above.
