@@ -2,7 +2,7 @@
 import copy,hashlib,json,math,re,secrets,time,uuid
 from contextlib import closing
 from solver import tracking_route,progress,solve
-from store import connect,load
+from store import connect,load,lock_sql
 
 class AccessError(Exception):
  def __init__(self,status,message):self.status=status;super().__init__(message)
@@ -33,6 +33,8 @@ def membership(db,meeting,guest):
  return dict(row)
 
 def publication(db,session):return db.execute('SELECT meeting FROM shared_publications WHERE session=?',(session,)).fetchone()
+def lock_meeting(db,meeting):db.execute(lock_sql('SELECT id FROM shared_meetings WHERE id=?'),(meeting,))
+def lock_session(db,session):db.execute(lock_sql('SELECT id FROM sessions WHERE id=?'),(session,))
 def authorize_session(db,session,guest):
  shared=publication(db,session)
  if shared:return membership(db,shared['meeting'],guest)
@@ -111,7 +113,7 @@ class Shared:
  def edit(self,id,guest,req,kind):
   net=load(self.path)
   with closing(connect(self.path)) as db,db:
-   db.execute('BEGIN IMMEDIATE');s=membership(db,id,guest);expected(s,req);unlocked(s)
+   db.execute('BEGIN IMMEDIATE');lock_meeting(db,id);s=membership(db,id,guest);expected(s,req);unlocked(s)
    if kind=='personal':
     if req.get('slot',s['slot'])!=s['slot']:raise AccessError(403,'You can edit only your own details')
     p=personal(net,req.get('details'));db.execute('UPDATE shared_members SET name=?,details_json=?,ready=1 WHERE meeting=? AND slot=?',(p['name'],json.dumps(p),id,s['slot']))
@@ -124,7 +126,7 @@ class Shared:
   return self.state(id,guest)
  def invite(self,id,guest,req):
   with closing(connect(self.path)) as db,db:
-   db.execute('BEGIN IMMEDIATE');s=membership(db,id,guest);organizer(s,guest);expected(s,req);unlocked(s)
+   db.execute('BEGIN IMMEDIATE');lock_meeting(db,id);s=membership(db,id,guest);organizer(s,guest);expected(s,req);unlocked(s)
    slot=req.get('slot');m=db.execute('SELECT * FROM shared_members WHERE meeting=? AND slot=?',(id,slot)).fetchone() if type(slot) is int else None
    if not m:raise ValueError('Unknown participant slot')
    if m['guest']:raise AccessError(409,'This participant has already joined')
@@ -149,7 +151,11 @@ class Shared:
    return dict(meeting_name=json.loads(row['options_json']).get('meeting_name') or 'Untitled meeting',participant_name=row['name'],claimed_by_you=row['claimed_by']==guest if guest else False)
  def accept(self,token,guest):
   with closing(connect(self.path)) as db,db:
-   db.execute('BEGIN IMMEDIATE');row=self.token(db,token)
+   db.execute('BEGIN IMMEDIATE')
+   if not isinstance(token,str) or not re.fullmatch(r'[A-Za-z0-9_-]{43}',token):self.token(db,token)
+   candidate=db.execute('SELECT meeting FROM shared_invitations WHERE token_hash=?',(hashlib.sha256(token.encode()).hexdigest(),)).fetchone()
+   if candidate:lock_meeting(db,candidate['meeting'])
+   row=self.token(db,token)
    if row['claimed_by']:
     if row['claimed_by']!=guest:raise AccessError(409,'This invitation has already been claimed')
     id=row['meeting']
@@ -168,13 +174,13 @@ class Shared:
    request=json.loads(s['options_json'])|{'participants':[json.loads(m['details_json']) for m in members]}
   result=solve(load(self.path),request)
   with closing(connect(self.path)) as db,db:
-   db.execute('BEGIN IMMEDIATE');current=membership(db,id,guest);expected(current,req);unlocked(current)
+   db.execute('BEGIN IMMEDIATE');lock_meeting(db,id);current=membership(db,id,guest);expected(current,req);unlocked(current)
    if not result['feasible']:return dict(result=result,shared=self.state(id,guest))
    sid=uuid.uuid4().hex;db.execute('INSERT INTO sessions(id,request_json,result_json,owner_guest_id) VALUES (?,?,?,?)',(sid,json.dumps(request),json.dumps(result,allow_nan=False),guest));db.execute('INSERT INTO shared_publications VALUES (?,?,?)',(sid,id,current['revision']));db.execute('UPDATE shared_meetings SET published_session=?,published_revision=revision,version=version+1 WHERE id=?',(sid,id))
   return dict(session_id=sid,shared=self.state(id,guest))
  def remove(self,id,guest,req):
   with closing(connect(self.path)) as db,db:
-   db.execute('BEGIN IMMEDIATE');s=membership(db,id,guest);organizer(s,guest);expected(s,req)
+   db.execute('BEGIN IMMEDIATE');lock_meeting(db,id);s=membership(db,id,guest);organizer(s,guest);expected(s,req)
    ids=[r[0] for r in db.execute('SELECT session FROM shared_publications WHERE meeting=?',(id,))]
    db.execute('DELETE FROM shared_meetings WHERE id=?',(id,))
    for sid in ids:db.execute('DELETE FROM progress_events WHERE session=?',(sid,));db.execute('DELETE FROM sessions WHERE id=?',(sid,))

@@ -1,5 +1,7 @@
 # Campus Meet — continuation handoff
 
+> **Deployment preparation — 30 November 2026:** work is now on `deployment/vercel-supabase`. Vercel WSGI and private Supabase Postgres support, a versioned schema, a safe backup importer, and deployment instructions are implemented on this branch. Before changes, a consistent ignored SQLite backup passed `integrity_check=ok`; it contains 22 saved sessions (14 ownerless), 27 progress events, three guest sessions and three shared meetings. Its 14 tables/1,043 rows and foreign keys were verified for import. Focused collaboration (18), guest/security (11), meeting metadata (4), transit tracking (3), and new storage/WSGI (5) tests passed; the representative two-person calculation matched its saved snapshot in 11.974 s. Existing SQLite ResourceWarnings remain. No Postgres target import or preview deployment occurred: no Supabase/Vercel project or credentials are configured and their CLIs are absent. See [docs/DEPLOYMENT.md](docs/DEPLOYMENT.md). This dated addendum supersedes the older statements below that deployment preparation remains unstarted; all other historical counts remain time-specific.
+
 Prepared **29 November 2026, Europe/Paris**, for continuation on **30 November 2026** from another Codex/ChatGPT account.
 
 **Tonight was documentation only.** No application changes, test runs, database initialisation/migration, repository creation/push or deployment were performed for this handoff. Tomorrow's invitation/participant UI refinements below remain **PENDING**.
