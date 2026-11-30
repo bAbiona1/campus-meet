@@ -1,4 +1,5 @@
 import gc
+import importlib
 import json
 import os
 import sys
@@ -74,6 +75,22 @@ class VercelAdapterTests(unittest.TestCase):
         response = self.request('GET', '/app.js')
         self.assertTrue(response['status'].startswith('200 '))
         self.assertIn(b'function', response['body'])
+    def test_vercel_flask_entrypoint_preserves_wsgi_routes(self):
+        previous = sys.modules.pop('app', None)
+        try:
+            with patch.dict(os.environ, {'CAMPUS_MEET_STORAGE': 'postgres', 'DATABASE_URL': 'postgresql://unused'}):
+                hosted = importlib.import_module('app')
+                client = hosted.app.test_client()
+                health = client.get('/api/health')
+                asset = client.get('/app.js')
+            self.assertEqual(health.status_code, 200)
+            self.assertEqual(health.get_json(), {'ok': True})
+            self.assertEqual(asset.status_code, 200)
+            self.assertIn(b'function', asset.data)
+        finally:
+            sys.modules.pop('app', None)
+            if previous is not None:
+                sys.modules['app'] = previous
 
 if __name__ == '__main__':
     unittest.main()

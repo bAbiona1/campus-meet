@@ -28,6 +28,10 @@ TABLE_KEYS = {
 }
 TABLE_ORDER = tuple(TABLE_KEYS)
 
+def _sort_rows_by_keys(table, rows, columns):
+    key_indexes = tuple(columns.index(key) for key in TABLE_KEYS[table])
+    return sorted(rows, key=lambda row: tuple(row[index] for index in key_indexes))
+
 def validate_backup(path):
     backup = Path(path).resolve()
     allowed = (ROOT / 'database' / 'backups').resolve()
@@ -59,7 +63,8 @@ def load_source(backup):
             if not columns[table]:
                 raise RuntimeError('SQLite backup has no columns for ' + table)
             order = ','.join('"' + key + '"' for key in keys)
-            data[table] = [tuple(row) for row in db.execute('SELECT * FROM "' + table + '" ORDER BY ' + order)]
+            rows = [tuple(row) for row in db.execute('SELECT * FROM "' + table + '" ORDER BY ' + order)]
+            data[table] = _sort_rows_by_keys(table, rows, columns[table])
         return data, columns
     finally:
         db.close()
@@ -79,12 +84,19 @@ def read_target(db, columns):
             'SELECT ' + ','.join('"' + column + '"' for column in columns[table]) +
             ' FROM campus_meet.' + table + ' ORDER BY ' + order
         ).fetchall()
-        result[table] = [tuple(row[column] for column in columns[table]) for row in rows]
+        result[table] = _sort_rows_by_keys(
+            table,
+            [tuple(row[column] for column in columns[table]) for row in rows],
+            columns[table],
+        )
     return result
 
 def verify_exact(source, target):
-    if any(source[table] != target[table] for table in TABLE_ORDER):
-        raise RuntimeError('Post-import row, identifier, or stored-content verification failed.')
+    for table in TABLE_ORDER:
+        if source[table] != target[table]:
+            raise RuntimeError(
+                'Post-import row, identifier, or stored-content verification failed for table ' + table + '.'
+            )
 
 def summarize(source, columns, backup, action, dry_run):
     counts = {table: len(source[table]) for table in TABLE_ORDER}

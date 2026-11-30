@@ -51,11 +51,11 @@ def verify(db):
         raise RuntimeError('PostgreSQL schema migration version is missing')
 
     privileges = db.execute(
-        "SELECT has_schema_privilege('anon','campus_meet','USAGE'), "
-        "has_schema_privilege('authenticated','campus_meet','USAGE'), "
-        "has_schema_privilege('service_role','campus_meet','USAGE')"
+        "SELECT has_schema_privilege('anon','campus_meet','USAGE') AS anon_usage, "
+        "has_schema_privilege('authenticated','campus_meet','USAGE') AS authenticated_usage, "
+        "has_schema_privilege('service_role','campus_meet','USAGE') AS service_role_usage"
     ).fetchone()
-    if any(privileges):
+    if any(privileges[name] for name in ('anon_usage', 'authenticated_usage', 'service_role_usage')):
         raise RuntimeError('A Supabase Data API role can access the private campus_meet schema')
 
     rls = db.execute(

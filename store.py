@@ -36,14 +36,14 @@ class _PostgresCursor:
     def fetchone(self):return self._row(self._cursor.fetchone())
     def fetchall(self):return [self._row(row) for row in self._cursor.fetchall()]
     def __iter__(self):
-        for row in self._cursor:return self._row(row)
+        for row in self._cursor:yield self._row(row)
     @property
     def rowcount(self):return self._cursor.rowcount
 
 class _PostgresConnection:
     def __init__(self,pool,connection):self._pool=pool;self._connection=connection;self._closed=False
     def execute(self,sql,params=None):
-        cursor=self._connection.execute(_postgres_sql(sql),params)
+        cursor=self._connection.execute(_postgres_sql(sql),params,binary=True)
         return _PostgresCursor(cursor)
     def executemany(self,sql,params):
         cursor=self._connection.cursor()
