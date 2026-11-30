@@ -1,6 +1,8 @@
 # Private runtime state; SQL schema/migrations remain source-controlled.
 /database/*
 !/database/*.sql
+!/database/migrations/
+!/database/migrations/*.sql
 *.db
 *.db-*
 *.sqlite
@@ -16,6 +18,8 @@
 # Credentials and machine-local state.
 .env
 .env.*
+!.env.example
+.vercel/
 *.pem
 *.key
 *.p12
@@ -67,3 +71,6 @@ Thumbs.db
 !/output/review/usability-20261129/
 /output/review/usability-20261129/*
 !/output/review/usability-20261129/fixture.json
+.vercel
+.env*
+!.env.example

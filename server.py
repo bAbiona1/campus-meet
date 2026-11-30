@@ -1,22 +1,23 @@
 """Campus Meet: Python 3.10+ standard library + IANA Europe/Paris timezone data."""
 import hashlib,secrets,ssl
 from contextlib import closing
-from collaboration import Shared,AccessError,authorize_session,publication,membership,expected,stages,unlocked,bump,compact_route
+from collaboration import Shared,AccessError,authorize_session,publication,membership,expected,stages,unlocked,bump,compact_route,lock_meeting,lock_session
 from http.cookies import SimpleCookie,CookieError
-import argparse,json,mimetypes,sqlite3,time,uuid,re,threading,urllib.request
+import argparse,json,mimetypes,time,uuid,re,threading,urllib.request
 from copy import deepcopy
 from functools import lru_cache
 from http.server import BaseHTTPRequestHandler,ThreadingHTTPServer
 from pathlib import Path
 from urllib.parse import urlparse,parse_qs
 from solver import solve,progress,safe_json,walking_network,coordinated_departure,inventory_signature,tracking_route
-from store import ROOT,connect,initialize,import_data,load,resolve_guest,create_guest
+from store import ROOT,connect,initialize,import_data,load,resolve_guest,create_guest,storage_backend,database_errors
 
 class GuestAccess(Exception):
     def __init__(self,status,message):self.status=status;super().__init__(message)
 
-def handler(db_path,secure_cookies=False):
+def handler(db_path,secure_cookies=False,tile_cache_dir=None):
     tile_lock=threading.BoundedSemaphore(4)
+    tile_cache_dir=Path(tile_cache_dir) if tile_cache_dir else Path(db_path).parent/'tile-cache'
     class Handler(BaseHTTPRequestHandler):
         def handle(self):
             try:super().handle()
@@ -79,7 +80,7 @@ def handler(db_path,secure_cookies=False):
                     z,x,y=map(int,match.groups())
                     if not 0<=z<=19 or not 0<=x<2**z or not 0<=y<2**z:return self.reply({'error':'Tile outside range'},400)
                     # On-demand viewport tiles only; cache for 7 days. No prefetch or bulk-download feature.
-                    cached=Path(db_path).parent/'tile-cache'/str(z)/str(x)/(str(y)+'.png')
+                    cached=tile_cache_dir/str(z)/str(x)/(str(y)+'.png')
                     if cached.is_file() and time.time()-cached.stat().st_mtime<604800:
                         body=cached.read_bytes()
                     else:
@@ -184,7 +185,11 @@ def handler(db_path,secure_cookies=False):
                     id=path.split('/')[3];i=req.get('participant');action=req.get('action')
                     if type(i) is not int or action not in ('start','advance','board','timing','stage'):raise ValueError('Invalid progress action')
                     with connect(db_path) as db:
-                        db.execute('BEGIN IMMEDIATE');shared=authorize_session(db,id,guest['id']);row=db.execute('SELECT result_json,request_json FROM sessions WHERE id=?',(id,)).fetchone()
+                        db.execute('BEGIN IMMEDIATE')
+                        link=publication(db,id)
+                        if link:lock_meeting(db,link['meeting'])
+                        lock_session(db,id)
+                        shared=authorize_session(db,id,guest['id']);row=db.execute('SELECT result_json,request_json FROM sessions WHERE id=?',(id,)).fetchone()
                         if not row:return self.reply({'error':'Saved meeting not found'},404)
                         result=json.loads(row[0])
                         if not 0<=i<len(result['routes']):raise ValueError('Unknown participant')
@@ -243,7 +248,7 @@ def handler(db_path,secure_cookies=False):
                 self.reply({'error':'Endpoint not found'},404)
             except (GuestAccess,AccessError) as e:self.reply({'error':str(e)},e.status)
             except (ValueError,TypeError,KeyError) as e:self.reply({'error':str(e)},400)
-            except sqlite3.Error:self.reply({'error':'Database update failed and was rolled back'},500)
+            except database_errors():self.reply({'error':'Database update failed and was rolled back'},500)
         def do_DELETE(self):
             try:
                 guest=self.write_guest()
@@ -255,6 +260,7 @@ def handler(db_path,secure_cookies=False):
                     db.execute('BEGIN IMMEDIATE')
                     authorize_session(db,id,guest['id'])
                     if publication(db,id):raise AccessError(409,'Delete the shared meeting through its organiser controls')
+                    lock_session(db,id)
                     row=db.execute('SELECT result_json FROM sessions WHERE id=? AND owner_guest_id=?',(id,guest['id'])).fetchone()
                     if not row:
                         db.rollback()
@@ -268,13 +274,17 @@ def handler(db_path,secure_cookies=False):
                     db.commit()
                 return self.reply({'deleted':True,'id':id,'destination':destination,'label':label,'window_start':saved.get('window_start'),'participants':participants})
             except (GuestAccess,AccessError) as e:self.reply({'error':str(e)},e.status)
-            except sqlite3.Error:
+            except database_errors():
                 return self.reply({'error':'Database update failed and was rolled back'},500)
     return Handler
 
 def main():
-    p=argparse.ArgumentParser(description=__doc__);p.add_argument('--port',type=int,default=8000);p.add_argument('--db',type=Path,default=ROOT/'database/campus.db');p.add_argument('--import-data',type=Path);p.add_argument('--secure-cookies',action='store_true',help='Use Secure cookies behind an HTTPS reverse proxy');a=p.parse_args();initialize(a.db)
-    if a.import_data:import_data(a.db,json.loads(a.import_data.read_text(encoding='utf-8')))
+    p=argparse.ArgumentParser(description=__doc__);p.add_argument('--port',type=int,default=8000);p.add_argument('--db',type=Path,default=ROOT/'database/campus.db');p.add_argument('--import-data',type=Path);p.add_argument('--secure-cookies',action='store_true',help='Use Secure cookies behind an HTTPS reverse proxy');a=p.parse_args()
+    if storage_backend()=='sqlite':
+        initialize(a.db)
+        if a.import_data:import_data(a.db,json.loads(a.import_data.read_text(encoding='utf-8')))
+    elif a.import_data:
+        raise SystemExit('--import-data is available only with SQLite storage')
     from zoneinfo import ZoneInfo,ZoneInfoNotFoundError
     try:ZoneInfo('Europe/Paris')
     except ZoneInfoNotFoundError:raise SystemExit('Timezone data missing. Run: python -m pip install tzdata')

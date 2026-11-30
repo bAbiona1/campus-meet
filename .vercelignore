@@ -1,0 +1,14 @@
+.env
+.env.*
+database/
+tests/
+output/
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+*.sqlite-*
+*.sqlite3-*
+*-wal
+*-shm
+*-journal

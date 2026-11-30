@@ -1,8 +1,108 @@
-import json,math,re,sqlite3
+import json,math,os,re,sqlite3,threading
 from pathlib import Path
 ROOT=Path(__file__).resolve().parent
 
-def connect(path):
+_PG_TABLES=('metadata','sources','nodes','edges','services','trips','guest_sessions','sessions','progress_events','shared_meetings','shared_members','shared_invitations','shared_publications','stage_reports','schema_migrations')
+_PG_POOL=None
+_PG_POOL_LOCK=threading.Lock()
+
+def storage_backend():
+    backend=os.environ.get('CAMPUS_MEET_STORAGE','sqlite').strip().lower()
+    if backend not in ('sqlite','postgres'):raise ValueError('CAMPUS_MEET_STORAGE must be sqlite or postgres')
+    return backend
+
+def lock_sql(sql):
+    return sql+' FOR UPDATE' if storage_backend()=='postgres' else sql
+
+def _postgres_sql(sql):
+    sql=re.sub(r'\bBEGIN\s+IMMEDIATE\b','BEGIN',sql,flags=re.IGNORECASE)
+    sql=re.sub(r'\bPRAGMA\s+foreign_keys\s*=\s*ON\s*;?','',sql,flags=re.IGNORECASE)
+    names='|'.join(_PG_TABLES)
+    sql=re.sub(r'\b(FROM|JOIN|INTO|UPDATE|TABLE|REFERENCES)\s+(?!campus_meet\.|[A-Za-z_]+\.)('+names+r')\b',
+               r'\1 campus_meet.\2',sql,flags=re.IGNORECASE)
+    return sql.replace('?','%s')
+
+class _PostgresRow(dict):
+    def __init__(self,names,values):
+        super().__init__(zip(names,values));self._values=values
+    def __getitem__(self,key):
+        if isinstance(key,int):return self._values[key]
+        return super().__getitem__(key)
+
+class _PostgresCursor:
+    def __init__(self,cursor):self._cursor=cursor
+    def _row(self,row):
+        return None if row is None else _PostgresRow([item.name for item in self._cursor.description],row)
+    def fetchone(self):return self._row(self._cursor.fetchone())
+    def fetchall(self):return [self._row(row) for row in self._cursor.fetchall()]
+    def __iter__(self):
+        for row in self._cursor:yield self._row(row)
+    @property
+    def rowcount(self):return self._cursor.rowcount
+
+class _PostgresConnection:
+    def __init__(self,pool,connection):self._pool=pool;self._connection=connection;self._closed=False
+    def execute(self,sql,params=None):
+        cursor=self._connection.execute(_postgres_sql(sql),params,binary=True)
+        return _PostgresCursor(cursor)
+    def executemany(self,sql,params):
+        cursor=self._connection.cursor()
+        cursor.executemany(_postgres_sql(sql),params)
+        return _PostgresCursor(cursor)
+    def executescript(self,script):
+        for statement in script.split(';'):
+            if statement.strip():self.execute(statement)
+    def commit(self):self._connection.commit()
+    def rollback(self):self._connection.rollback()
+    def close(self):
+        if not self._closed:
+            self._closed=True
+            self._pool.putconn(self._connection)
+    def __enter__(self):return self
+    def __exit__(self,kind,value,traceback):
+        try:
+            if kind is None:self.commit()
+            else:self.rollback()
+        except Exception:
+            self.rollback()
+            raise
+        finally:self.close()
+
+def _postgres_pool():
+    global _PG_POOL
+    if _PG_POOL is not None:return _PG_POOL
+    with _PG_POOL_LOCK:
+        if _PG_POOL is not None:return _PG_POOL
+        url=os.environ.get('DATABASE_URL','').strip()
+        if not url:raise RuntimeError('DATABASE_URL is required when CAMPUS_MEET_STORAGE=postgres')
+        from urllib.parse import urlsplit
+        parsed=urlsplit(url)
+        if parsed.scheme not in ('postgres','postgresql') or not parsed.hostname:
+            raise RuntimeError('DATABASE_URL must be a PostgreSQL connection URI')
+        if os.environ.get('VERCEL') and (parsed.port!=6543 or not parsed.hostname.endswith('.pooler.supabase.com')):
+            raise RuntimeError('Vercel requires the Supabase transaction-pooler URI on port 6543')
+        try:
+            from psycopg_pool import ConnectionPool
+        except ImportError as error:
+            raise RuntimeError('Install psycopg[binary,pool] to use PostgreSQL storage') from error
+        _PG_POOL=ConnectionPool(url,min_size=0,max_size=4,timeout=8,
+                                kwargs={'sslmode':'require','connect_timeout':8,'prepare_threshold':None})
+    return _PG_POOL
+
+def database_errors():
+    if storage_backend()=='postgres':
+        try:
+            from psycopg import Error
+            from psycopg_pool import PoolTimeout
+            return (sqlite3.Error,Error,PoolTimeout)
+        except ImportError:pass
+    return (sqlite3.Error,)
+
+def connect(path=None):
+    if storage_backend()=='postgres':
+        pool=_postgres_pool()
+        return _PostgresConnection(pool,pool.getconn(timeout=8))
+    if path is None:path=ROOT/'database/campus.db'
     db=sqlite3.connect(path,timeout=15);db.row_factory=sqlite3.Row;db.execute('PRAGMA foreign_keys=ON');return db
 
 def validate(data):
@@ -38,6 +138,7 @@ def validate(data):
     return data
 
 def import_data(path,data):
+    if storage_backend()!='sqlite':raise RuntimeError('Inventory replacement is supported only for local SQLite databases')
     validate(data)
     with connect(path) as db:
         for t in ('trips','edges','services','nodes','sources','metadata'):db.execute('DELETE FROM '+t)
@@ -50,6 +151,7 @@ def import_data(path,data):
         for t in data['trips']:db.execute('INSERT INTO trips VALUES (?,?,?,?,?)',(t['id'],t['origin'],t['destination'],t['service'],json.dumps(t)))
 
 def initialize(path):
+    if storage_backend()!='sqlite':raise RuntimeError('PostgreSQL requires the explicit migration and import commands')
     Path(path).parent.mkdir(parents=True,exist_ok=True)
     migrate_guest_ownership(path)
     migrate_collaboration(path)
