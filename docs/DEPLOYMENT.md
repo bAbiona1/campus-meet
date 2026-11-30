@@ -26,11 +26,18 @@ Official references: [Vercel Python runtime](https://vercel.com/docs/functions/r
 
 ## Create and import the database
 
-Use an isolated Supabase project for preview data, not a production database. After setting the two variables in a local PowerShell session to that isolated database:
+Use the intended isolated Supabase project for preview data, not a production database. Inspect its existing schema before writing. The Vercel application must use the **Transaction pooler** URI on port `6543`. For one-off migration/import commands, Supabase recommends a direct connection or the **Session pooler** on port `5432`; copy the matching URI from the project's Connect dialog. Direct connections may require IPv6 reachability. These tools use the same bounded Psycopg pool, TLS and disabled prepared statements, but execute as one-off database transactions. Do not put the migration connection URI in Vercel's Preview settings.
+
+The local `.env` file is ignored and is not loaded by Python automatically. Copy `.env.example` to `.env`, set `CAMPUS_MEET_STORAGE=postgres`, and enter the migration connection URI locally. Then load it into the current PowerShell process without printing it:
 
 ```powershell
-$env:CAMPUS_MEET_STORAGE = 'postgres'
-$env:DATABASE_URL = '<server-side Supabase transaction-pooler URI>'
+Copy-Item .env.example .env
+$config = @{}
+Get-Content .env | ForEach-Object {
+    if ($_ -match '^\s*([A-Z_]+)=(.*)$') { $config[$matches[1]] = $matches[2] }
+}
+$env:CAMPUS_MEET_STORAGE = $config['CAMPUS_MEET_STORAGE']
+$env:DATABASE_URL = $config['DATABASE_URL']
 
 py -3 -B tools/postgres_migrate.py
 py -3 -B tools/import_sqlite_to_postgres.py --backup database\backups\<verified-backup-name>.sqlite --dry-run
@@ -45,7 +52,7 @@ Guest and saved-session rows are preserved, but browser cookies are hostname-sco
 
 ## Vercel Preview
 
-Install the Vercel CLI from its official documentation and authenticate with `vercel login` (browser flow); no token needs to be pasted into chat. Link this checkout with `vercel link`, then add the two variables to **Preview only** with `vercel env add CAMPUS_MEET_STORAGE preview` and `vercel env add DATABASE_URL preview`; enter values only in the local CLI prompt. Deploy with `vercel deploy` (not `--prod`). The root WSGI `app` routes API and existing static paths through the function; static files, docs and the network JSON are bundled. Do not set production variables or promote this deployment.
+Install the Vercel CLI from its official documentation and authenticate with `vercel login` (browser flow); no token needs to be pasted into chat. Inspect the personal `babiona1` account's project list before creating anything; link or create only the `campus-meet` project if it does not already exist. Add `CAMPUS_MEET_STORAGE=postgres` and the Supabase **Transaction pooler** `DATABASE_URL` to **Preview only** using the Vercel dashboard or CLI prompt; never put the value in source control or chat. Deploy with `vercel deploy` (not `--prod`). The root WSGI `app` routes API and existing static paths through the function; static files, docs and the network JSON are bundled. Do not set production variables or promote this deployment.
 
 After deployment, verify `/api/health`, guest creation and cookie flags, assets, invitation URL host, shared membership/reporting, Resume/progress persistence and permissions using isolated preview records. A successful CLI upload is not a substitute for checking the preview URL in a browser.
 
@@ -63,7 +70,7 @@ Local startup remains `py -3 -B server.py` with SQLite. To run locally against a
 
 ## Remaining manual steps
 
-- Authenticate to Supabase and Vercel in their official browser/CLI flows.
-- Create/select an isolated Supabase preview project and Vercel project; configure Preview-only server variables.
+- Authenticate to Supabase and Vercel in their official browser/CLI flows; verify the existing `campus-meet` Supabase project's actual status and schema.
+- Inspect the Vercel account first; link the existing `campus-meet` project or create it once if absent. Configure Preview-only server variables.
 - Run schema migration and backup import against that isolated database.
 - Deploy the Vercel preview and complete the HTTPS/browser persistence checks above.
