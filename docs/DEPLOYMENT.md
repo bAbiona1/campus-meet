@@ -28,12 +28,16 @@ Official references: [Vercel Python runtime](https://vercel.com/docs/functions/r
 
 Use the intended isolated Supabase project for preview data, not a production database. Inspect its existing schema before writing. The Vercel application must use the **Transaction pooler** URI on port `6543`. For one-off migration/import commands, Supabase recommends a direct connection or the **Session pooler** on port `5432`; copy the matching URI from the project's Connect dialog. Direct connections may require IPv6 reachability. These tools use the same bounded Psycopg pool, TLS and disabled prepared statements, but execute as one-off database transactions. Do not put the migration connection URI in Vercel's Preview settings.
 
-The local `.env` file is ignored and is not loaded by Python automatically. Copy `.env.example` to `.env`, set `CAMPUS_MEET_STORAGE=postgres`, and enter the migration connection URI locally. Then load it into the current PowerShell process without printing it:
+This checkout is under OneDrive, so do not put a database URI in a workspace `.env` that could sync. Keep the migration configuration outside the repository, for example at `%LOCALAPPDATA%\CampusMeet\.env`; Python does not load it automatically. If that file does not exist, create it from `.env.example`, then set `CAMPUS_MEET_STORAGE=postgres` and enter the Direct/Session pooler URI on port `5432` locally. Do not overwrite an existing local config. Load it into the current PowerShell process without printing it:
 
 ```powershell
-Copy-Item .env.example .env
+$localConfig = Join-Path $env:LOCALAPPDATA 'CampusMeet\.env'
+if (-not (Test-Path -LiteralPath $localConfig)) {
+    New-Item -ItemType Directory -Force (Split-Path $localConfig) | Out-Null
+    Copy-Item .env.example $localConfig
+}
 $config = @{}
-Get-Content .env | ForEach-Object {
+Get-Content $localConfig | ForEach-Object {
     if ($_ -match '^\s*([A-Z_]+)=(.*)$') { $config[$matches[1]] = $matches[2] }
 }
 $env:CAMPUS_MEET_STORAGE = $config['CAMPUS_MEET_STORAGE']
@@ -71,6 +75,6 @@ Local startup remains `py -3 -B server.py` with SQLite. To run locally against a
 ## Remaining manual steps
 
 - Project discovery is complete: the intended Supabase `campus-meet` project was opened and its schema inspected read-only; the Vercel CLI is authenticated as `babiona1`, and the one `campus-meet` project is linked to `bAbiona1/campus-meet` with `main` as the production branch. No Vercel deployment exists yet. The Supabase project is for Preview only.
-- Copy `.env.example` to ignored `.env` and set `CAMPUS_MEET_STORAGE=postgres` plus the Supabase Direct/Session pooler URI on port `5432` for the one-off migration/import. Keep the separate Transaction pooler URI on port `6543` only in Vercel's **Preview** environment variables. Do not send either URI in chat.
+- Set up `%LOCALAPPDATA%\CampusMeet\.env` (outside this OneDrive workspace) with `CAMPUS_MEET_STORAGE=postgres` and the Supabase Direct/Session pooler URI on port `5432` for the one-off migration/import. Keep the separate Transaction pooler URI on port `6543` only in Vercel's **Preview** environment variables. Do not send either URI in chat.
 - Run schema migration and backup import against that isolated database.
 - Deploy the Vercel preview and complete the HTTPS/browser persistence checks above.
