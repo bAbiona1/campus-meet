@@ -1,4 +1,4 @@
-# Campus Meet — Montbéliard ↔ Belfort
+# Campus Meet Montbéliard ↔ Belfort
 
 Current location network: **53 nodes / 132 directed walking-access edges**, **19 public starting places** and **11 default meeting destinations** plus optional confirmed Room 212. Place d’Armes and Place Georges-Corbis remain in the Belfort graph for transit and historical snapshots but are no longer choices for new plans. See [LOCATIONS.md](docs/LOCATIONS.md).
 
