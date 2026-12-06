@@ -2,7 +2,7 @@
 
 **Collaborative multimodal meeting planner for Montbéliard and Belfort, France.**
 
-Campus Meet is a Master's coursework web application developed for Mobilities in Smart Cities. It helps groups choose a feasible shared meeting location when participants have different starting points, departure times, transport options and availability.
+Campus Meet is a collaborative Master's coursework web application developed as a group project for Mobilities in Smart Cities. It helps groups choose a feasible shared meeting location when participants have different starting points, departure times, transport options and availability.
 
 ## Features
 
@@ -44,6 +44,13 @@ Open http://localhost:8000. On Windows, use `py -3` in place of `python` if need
 ## Verification and limitations
 
 The project records backend and desktop/mobile browser acceptance checks in [TESTS.md](docs/TESTS.md). Timetables are snapshots, some entrance and platform access times are estimated, and progress is manually reported. There is no live disruption feed, automatic rerouting or surveyed indoor navigation.
+
+## Authors
+
+- Boluwatife Abiona
+- Cynthia Ayetolou
+
+Developed as a group project for the Master's course Mobilities in Smart Cities.
 
 ## Further documentation
 
