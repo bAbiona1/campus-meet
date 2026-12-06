@@ -1,4 +1,73 @@
-# Campus Meet Montbéliard ↔ Belfort
+# Campus Meet
+
+**Collaborative multimodal meeting planner for Montbéliard and Belfort, France.**
+
+Campus Meet is a collaborative Master's coursework web application developed as a group project for Mobilities in Smart Cities. It helps groups choose a feasible shared meeting location when participants have different starting points, departure times, transport options and availability.
+
+## Features
+
+- Interactive Leaflet map with OpenStreetMap context.
+- Walking, scheduled bus and train journey planning for up to eight participants.
+- Earliest gathering optimization and an alternative minimax objective.
+- Individual itineraries, candidate comparisons and coordinated departure suggestions.
+- Guest-based invitations, shared planning, saved meetings and manual journey progress.
+
+## Technical approach
+
+The Python solver uses the course's repeated X/Y/Z matrix relaxation method on walking and timetable-event graphs. It evaluates feasible meeting candidates against each participant's availability and required meeting duration. The default objective minimizes the time when everyone has arrived; minimax instead minimizes the longest individual journey.
+
+The current documented network contains **53 nodes, 132 directed walking/access edges, 19 public starting places and 11 default meeting destinations**, plus an optional confirmed classroom.
+
+| Layer | Implementation |
+| --- | --- |
+| Interface | HTML, CSS, JavaScript, Leaflet |
+| Routing and API | Python, repeated matrix relaxation, timetable events |
+| Local persistence | SQLite |
+| Hosted configuration | Flask WSGI entrypoint, Vercel, Supabase PostgreSQL |
+| Mobility data | OpenStreetMap and downloaded GTFS schedules |
+
+## Example
+
+In the documented coursework scenario, three participants departing at 09:00 from Room 212, Belfort-Ville and the campus library approach gather at Montbéliard station at approximately 09:28:02. Their respective journeys take about 28 minutes, 21 minutes and 28 minutes. This is a reproducible planning scenario using the supplied network and explicit access estimates, not a live travel forecast.
+
+## Run locally
+
+Requires Python 3.10 or newer. From the repository root:
+
+```bash
+python -m pip install tzdata
+python server.py
+```
+
+Open http://localhost:8000. On Windows, use `py -3` in place of `python` if needed. A fresh local database is initialized automatically; private working databases are not distributed.
+
+## Verification and limitations
+
+The project records backend and desktop/mobile browser acceptance checks in [TESTS.md](docs/TESTS.md). Timetables are snapshots, some entrance and platform access times are estimated, and progress is manually reported. There is no live disruption feed, automatic rerouting or surveyed indoor navigation.
+
+## Authors
+
+- Boluwatife Abiona
+- Cynthia Ayetolou
+
+Developed as a group project for the Master's course Mobilities in Smart Cities.
+
+## Further documentation
+
+- [Implementation summary](docs/IMPLEMENTED.md)
+- [Academic report](docs/REPORT.md)
+- [Data and modelling assumptions](docs/DATA.md)
+- [Demonstration scenarios](docs/DEMO.md)
+- [Collaboration](docs/COLLABORATION.md)
+- [Deployment](docs/DEPLOYMENT.md)
+- [Data and software attribution](docs/ATTRIBUTION.md)
+
+---
+
+<details>
+<summary>Original detailed coursework README and operational instructions</summary>
+
+## Campus Meet Montbéliard ↔ Belfort
 
 Current location network: **53 nodes / 132 directed walking-access edges**, **19 public starting places** and **11 default meeting destinations** plus optional confirmed Room 212. Place d’Armes and Place Georges-Corbis remain in the Belfort graph for transit and historical snapshots but are no longer choices for new plans. See [LOCATIONS.md](docs/LOCATIONS.md).
 
@@ -216,3 +285,6 @@ The 29 November focused stabilization preserves a loaded meeting and its progres
 ## Collaborative guest meetings
 
 Invite from an eligible participant card, explicitly accept in the recipient’s guest browser, and let each person Apply their own details. The organiser calculates/recalculates; each member tracks only their own itinerary stages. Shared planning locks when anyone starts. The simple non-invited planner remains available. [Flow, permissions, migration and local-server limitations](docs/COLLABORATION.md).
+
+
+</details>
