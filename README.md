@@ -2,7 +2,7 @@
 
 **Collaborative multimodal meeting planner for Montbéliard and Belfort, France.**
 
-Campus Meet is a collaborative Master's coursework web application developed as a group project for Mobilities in Smart Cities. It helps groups choose a feasible shared meeting location when participants have different starting points, departure times, transport options and availability.
+Campus Meet helps groups choose a feasible shared meeting location based on individual starting points, departure times, transport options and availability.
 
 ## Features
 
@@ -14,7 +14,7 @@ Campus Meet is a collaborative Master's coursework web application developed as 
 
 ## Technical approach
 
-The Python solver uses the course's repeated X/Y/Z matrix relaxation method on walking and timetable-event graphs. It evaluates feasible meeting candidates against each participant's availability and required meeting duration. The default objective minimizes the time when everyone has arrived; minimax instead minimizes the longest individual journey.
+The Python solver uses repeated X/Y/Z matrix relaxation method on walking and timetable-event graphs. It evaluates feasible meeting candidates against each participant's availability and required meeting duration. The default objective minimizes the time when everyone has arrived; minimax instead minimizes the longest individual journey.
 
 The current documented network contains **53 nodes, 132 directed walking/access edges, 19 public starting places and 11 default meeting destinations**, plus an optional confirmed classroom.
 
@@ -28,7 +28,7 @@ The current documented network contains **53 nodes, 132 directed walking/access 
 
 ## Example
 
-In the documented coursework scenario, three participants departing at 09:00 from Room 212, Belfort-Ville and the campus library approach gather at Montbéliard station at approximately 09:28:02. Their respective journeys take about 28 minutes, 21 minutes and 28 minutes. This is a reproducible planning scenario using the supplied network and explicit access estimates, not a live travel forecast.
+In the documented planning scenario, three participants departing at 09:00 from Room 212, Belfort-Ville and the campus library approach gather at Montbéliard station at approximately 09:28:02. Their respective journeys take about 28 minutes, 21 minutes and 28 minutes. This is a reproducible planning scenario using the supplied network and explicit access estimates, not a live travel forecast.
 
 ## Run locally
 
@@ -50,12 +50,11 @@ The project records backend and desktop/mobile browser acceptance checks in [TES
 - Boluwatife Abiona
 - Cynthia Ayetolou
 
-Developed as a group project for the Master's course Mobilities in Smart Cities.
 
 ## Further documentation
 
 - [Implementation summary](docs/IMPLEMENTED.md)
-- [Academic report](docs/REPORT.md)
+- [Technical report](docs/REPORT.md)
 - [Data and modelling assumptions](docs/DATA.md)
 - [Demonstration scenarios](docs/DEMO.md)
 - [Collaboration](docs/COLLABORATION.md)
@@ -65,7 +64,7 @@ Developed as a group project for the Master's course Mobilities in Smart Cities.
 ---
 
 <details>
-<summary>Original detailed coursework README and operational instructions</summary>
+<summary>Detailed implementation and operational instructions</summary>
 
 ## Campus Meet Montbéliard ↔ Belfort
 
