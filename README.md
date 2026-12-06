@@ -4,6 +4,8 @@
 
 Campus Meet helps groups choose a feasible shared meeting location based on individual starting points, departure times, transport options and availability.
 
+**[Live application](https://campus-meet-beta.vercel.app/)**
+
 ## Features
 
 - Interactive Leaflet map with OpenStreetMap context.
