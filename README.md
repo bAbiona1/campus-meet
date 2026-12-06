@@ -6,32 +6,6 @@ Campus Meet helps groups choose a feasible shared meeting location based on indi
 
 **[Live application](https://campus-meet-beta.vercel.app/)**
 
-## Application preview
-
-### Plan a meeting
-
-Configure participants, starting locations and availability on an interactive campus map.
-
-![Campus Meet planning interface](docs/assets/plan.png)
-
-### Meet
-
-Review the selected meeting location, gathering time and individual itineraries.
-
-![Campus Meet calculated meeting results](docs/assets/meet.png)
-
-### Track
-
-Follow planned journey stages and manually report progress.
-
-![Campus Meet journey tracking interface](docs/assets/track.png)
-
-### Mobile experience
-
-<img src="docs/assets/mobile-welcome.png" alt="Campus Meet mobile welcome screen" width="280">
-
-*Original application captures from the project demonstration. Map data © OpenStreetMap contributors.*
-
 ## Features
 
 - Interactive Leaflet map with OpenStreetMap context.
@@ -57,6 +31,20 @@ The current documented network contains **53 nodes, 132 directed walking/access 
 ## Example
 
 In the documented planning scenario, three participants departing at 09:00 from Room 212, Belfort-Ville and the campus library approach gather at Montbéliard station at approximately 09:28:02. Their respective journeys take about 28 minutes, 21 minutes and 28 minutes. This is a reproducible planning scenario using the supplied network and explicit access estimates, not a live travel forecast.
+
+## Application walkthrough
+
+| Plan | Meet |
+| --- | --- |
+| <img src="docs/assets/plan.png" alt="Planning interface" width="460"> | <img src="docs/assets/meet.png" alt="Meeting results" width="460"> |
+| Configure participants and starting locations. | Compare the selected meeting point and individual itineraries. |
+
+| Track | Mobile experience |
+| --- | --- |
+| <img src="docs/assets/track.png" alt="Journey tracking" width="460"> | <img src="docs/assets/mobile-welcome.png" alt="Mobile welcome screen" width="200"> |
+| Follow journey stages and manually report progress. | Access the application on a mobile device. |
+
+*Original application captures. Map data © OpenStreetMap contributors.*
 
 ## Run locally
 
