@@ -6,6 +6,32 @@ Campus Meet helps groups choose a feasible shared meeting location based on indi
 
 **[Live application](https://campus-meet-beta.vercel.app/)**
 
+## Application preview
+
+### Plan a meeting
+
+Configure participants, starting locations and availability on an interactive campus map.
+
+![Campus Meet planning interface](docs/assets/plan.png)
+
+### Meet
+
+Review the selected meeting location, gathering time and individual itineraries.
+
+![Campus Meet calculated meeting results](docs/assets/meet.png)
+
+### Track
+
+Follow planned journey stages and manually report progress.
+
+![Campus Meet journey tracking interface](docs/assets/track.png)
+
+### Mobile experience
+
+<img src="docs/assets/mobile-welcome.png" alt="Campus Meet mobile welcome screen" width="280">
+
+*Original application captures from the project demonstration. Map data © OpenStreetMap contributors.*
+
 ## Features
 
 - Interactive Leaflet map with OpenStreetMap context.
