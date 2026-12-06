@@ -34,15 +34,29 @@ In the documented planning scenario, three participants departing at 09:00 from 
 
 ## Application walkthrough
 
-| Plan | Meet |
-| --- | --- |
-| <img src="docs/assets/plan.png" alt="Planning interface" width="460"> | <img src="docs/assets/meet.png" alt="Meeting results" width="460"> |
-| Configure participants and starting locations. | Compare the selected meeting point and individual itineraries. |
+### Plan
 
-| Track | Mobile experience |
-| --- | --- |
-| <img src="docs/assets/track.png" alt="Journey tracking" width="460"> | <img src="docs/assets/mobile-welcome.png" alt="Mobile welcome screen" width="200"> |
-| Follow journey stages and manually report progress. | Access the application on a mobile device. |
+Configure participants, starting locations and availability.
+
+![Planning interface](docs/assets/plan.png)
+
+### Meet
+
+Review the selected meeting point and individual itineraries.
+
+![Meeting results](docs/assets/meet.png)
+
+### Track
+
+Follow journey stages and manually report progress.
+
+![Journey tracking](docs/assets/track.png)
+
+### Mobile experience
+
+Access the application from a mobile device.
+
+<p align="center"><img src="docs/assets/mobile-welcome.png" alt="Mobile welcome screen" width="300"></p>
 
 *Original application captures. Map data © OpenStreetMap contributors.*
 
